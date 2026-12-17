@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "seasonal-holiday-category-facts",
+    "title": "Seasonal & Holiday Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping holiday décor and gifts to the catalog.",
+    "description": "What the seasonal and holiday category covers — décor and gifts for Christmas, Easter, Fourth of July, Father's Day, and other seasonal occasions.",
+    "url": "https://gableby.com/pages/seasonal-holiday-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Christmas",
+        "Trees, ornaments, lights, holiday décor and gifts",
+        "Winter celebration",
+        "Plan around display space"
+      ],
+      [
+        "Spring & summer",
+        "Easter, Fourth of July, seasonal accents",
+        "Warm-weather occasions",
+        "Match to the season"
+      ],
+      [
+        "Family occasions",
+        "Father's Day and other gifting moments",
+        "Personal gifting",
+        "Choose by recipient"
+      ],
+      [
+        "Seasonal décor",
+        "Wreaths, decorations, swap-out pieces",
+        "Rotating the look",
+        "Store off-season"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Fabric and yarn",
+        "Ornaments, wreaths, and décor may use fabric or yarn; review care on the listing."
+      ],
+      [
+        "Plastic and resin",
+        "Some decorations and figures use plastic or resin; check the product page."
+      ],
+      [
+        "Metal and wood",
+        "Accents may use metal or wood; review finish and storage on the listing."
+      ]
+    ],
+    "related": [
+      "category-home-decor",
+      "outdoor-backyard-balcony"
+    ],
+    "note": "Reference grouping by occasion; dimensions, materials, and off-season care are stated on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/seasonal-holiday-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/seasonal-holiday-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
