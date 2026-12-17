@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "kitchen-coverage",
+    "title": "Kitchen Coverage",
+    "group": "room",
+    "audience": "Anyone mapping kitchen pieces to the catalog.",
+    "description": "What the kitchen covers — cookware, food storage, tableware, and organization for everyday cooking and meals.",
+    "url": "https://gableby.com/pages/kitchen-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Cookware & bakeware",
+        "Skillets, saucepans, stockpots, baking sheets",
+        "Cooking and baking",
+        "Group by cooking flow"
+      ],
+      [
+        "Food storage",
+        "Canisters, sealed containers, pantry organizers",
+        "Food and staples",
+        "Fit to pantry space"
+      ],
+      [
+        "Tableware & serveware",
+        "Plates, bowls, mugs, glasses, serving pieces",
+        "Meals and sharing",
+        "Plan settings per guest"
+      ],
+      [
+        "Organization",
+        "Racks, dividers, small-space storage",
+        "Keeping the kitchen workable",
+        "Measure cabinet space"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Stainless steel",
+        "Common in cookware and some serveware; finish and care vary by listing."
+      ],
+      [
+        "Ceramic and stoneware",
+        "Plates, bowls, and bakeware vary by material; review glaze and care on the product page."
+      ],
+      [
+        "Glass and wood",
+        "Storage and boards may be glass or wood; review washing and care on the listing."
+      ]
+    ],
+    "related": [
+      "category-kitchen-dining",
+      "ref-storage-by-room"
+    ],
+    "note": "Reference kitchen workflow; cookware dimensions, pack counts, and care are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
