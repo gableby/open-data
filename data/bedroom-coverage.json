@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "bedroom-coverage",
+    "title": "Bedroom Coverage",
+    "group": "room",
+    "audience": "Anyone mapping bedroom pieces to the catalog.",
+    "description": "What the bedroom covers — beds, bedding, storage, lighting, and textiles for rest and dressing.",
+    "url": "https://gableby.com/pages/bedroom-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Beds & frames",
+        "Frames, headboards, mattress and base pairings",
+        "Rest",
+        "Plan the bed first"
+      ],
+      [
+        "Bedding & pillows",
+        "Sheets, duvets, blankets, pillows, layers",
+        "Dressing the bed",
+        "Match mattress size"
+      ],
+      [
+        "Storage",
+        "Dressers, nightstands, wardrobes, armoires, trunks",
+        "Clothing and personal items",
+        "Fit around door swing"
+      ],
+      [
+        "Lighting & textiles",
+        "Bedside lamps, window treatments, room textiles",
+        "Light and soft finish",
+        "Keep light in reach"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Cotton and blends",
+        "Common for sheets and linens; weave and feel vary, so check the listing."
+      ],
+      [
+        "Upholstered and wood",
+        "Headboards and frames may be upholstered or wood; review finish and care on the product page."
+      ],
+      [
+        "Metal",
+        "Some frames and storage use metal; review finish and assembly on the listing."
+      ]
+    ],
+    "related": [
+      "category-bedding-bath",
+      "ref-bed-mattress-sizes"
+    ],
+    "note": "Reference room layout; mattress and furniture dimensions, depth, and care are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedroom-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedroom-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
