@@ -1,0 +1,109 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "patio-outdoor-category-facts",
+    "title": "Patio & Outdoor Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping outdoor seating, dining, and shade to the catalog.",
+    "description": "What the patio and outdoor category covers — seating, dining, shade, rugs, cushions, planters, and storage for decks and backyards.",
+    "url": "https://gableby.com/pages/patio-outdoor-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Outdoor seating",
+        "Chairs, sofas, loveseats, benches, loungers, swings",
+        "Open-air relaxing",
+        "Measure deck or balcony first"
+      ],
+      [
+        "Outdoor dining",
+        "Tables, chair sets, bistro and bar sets",
+        "Meals outside",
+        "Scale to the footprint"
+      ],
+      [
+        "Shade & comfort",
+        "Umbrellas, cushions, pillows, outdoor rugs",
+        "Cover and soft finish",
+        "Match to seating group"
+      ],
+      [
+        "Planters & décor",
+        "Planters, lanterns, outdoor accents",
+        "Plants and styling",
+        "Choose by outdoor placement"
+      ],
+      [
+        "Outdoor storage",
+        "Deck boxes, storage benches, off-season storage",
+        "Protecting outdoor items",
+        "Check cover and care"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Wicker and rattan (outdoor)",
+        "Woven outdoor furniture; review weather suitability and care on the listing."
+      ],
+      [
+        "Metal",
+        "Frames and tables may use aluminum or steel; finish and weather care vary by product."
+      ],
+      [
+        "Teak and other woods",
+        "Outdoor woods weather over time; review treatment and care on the product page."
+      ],
+      [
+        "Fabric and mesh",
+        "Cushions and sling seats use outdoor textiles; check the listing for care and drying."
+      ]
+    ],
+    "related": [
+      "outdoor-backyard-balcony",
+      "room-living-room"
+    ],
+    "note": "Reference grouping by outdoor use; outdoor suitability, care, and dimensions are stated on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/patio-outdoor-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/patio-outdoor-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
