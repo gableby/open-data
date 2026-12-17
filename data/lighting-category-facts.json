@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "lighting-category-facts",
+    "title": "Lighting Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping fixture types and lighting roles to the catalog.",
+    "description": "What the lighting category covers — ambient, task, and accent fixtures, lamps, shades, and bulbs matched to each room.",
+    "url": "https://gableby.com/pages/lighting-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Ambient",
+        "Flush mount, pendant, chandelier, floor lamp",
+        "Overall room light",
+        "General illumination"
+      ],
+      [
+        "Task",
+        "Desk, table, floor, under-focus lamps",
+        "Reading, cooking, work",
+        "Focused light on a surface"
+      ],
+      [
+        "Accent",
+        "Sconces, spotlights, string lights",
+        "Highlighting a feature",
+        "Corner or piece accent"
+      ],
+      [
+        "Lamps & shades",
+        "Table, floor, bedside, reading lamps",
+        "Portable light sources",
+        "Match shade to the lamp"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Metal",
+        "Used in fixture bodies and frames; finish and mounting vary by listing."
+      ],
+      [
+        "Glass and shade materials",
+        "Shades may be glass, fabric, or other materials; review on the product page."
+      ],
+      [
+        "Resin and composite",
+        "Some fixture bodies use composite materials; check the listing for details."
+      ]
+    ],
+    "related": [
+      "ref-room-lighting-zones",
+      "room-home-office"
+    ],
+    "note": "Role-based reference; bulb type, output, tone, and compatibility are stated on each fixture listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/lighting-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/lighting-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
