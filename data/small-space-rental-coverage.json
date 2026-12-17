@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "small-space-rental-coverage",
+    "title": "Small-Space & Rental Coverage",
+    "group": "room",
+    "audience": "Anyone mapping compact, multi-use pieces for small apartments and rentals.",
+    "description": "Compact, multi-use, and easy-to-move pieces for small apartments and rentals, with no-drill and flexible options.",
+    "url": "https://gableby.com/pages/small-space-rental-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Compact seating & tables",
+        "Scaled-down sofas, chairs, tables",
+        "Tight rooms",
+        "Measure the doorway too"
+      ],
+      [
+        "Multi-use pieces",
+        "Futons, daybeds, ottomans, dual-role items",
+        "Two roles in one",
+        "Prioritize flexible pieces"
+      ],
+      [
+        "Moveable, no-drill",
+        "Free-standing, over-door, non-permanent pieces",
+        "Rental-friendly setup",
+        "No wall mounting needed"
+      ],
+      [
+        "Space-saving storage",
+        "Under-bed, vertical, stackable organizers",
+        "Making room",
+        "Use vertical and under-bed space"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Upholstered and wood",
+        "Compact seating and tables may be upholstered or wood; check the listing."
+      ],
+      [
+        "Metal and wire",
+        "Multi-use frames and racks may use metal or wire; review assembly on the product page."
+      ],
+      [
+        "Fabric and plastic",
+        "Storage and soft pieces may use fabric or plastic; review care on the listing."
+      ]
+    ],
+    "related": [
+      "category-organization",
+      "room-living-room"
+    ],
+    "note": "Reference compact and rental-friendly options; dimensions and install type are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/small-space-rental-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/small-space-rental-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
