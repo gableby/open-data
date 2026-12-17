@@ -1,0 +1,101 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "storage-by-room-guide",
+    "title": "Storage by Room Guide",
+    "group": "reference",
+    "audience": "Anyone organizing storage across rooms of the home.",
+    "description": "Where common household items are stored by room, matched to the organizer types that fit each space.",
+    "url": "https://gableby.com/pages/storage-by-room-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Bedroom",
+        "Clothing, linens, off-season",
+        "Closet, dresser, under-bed bins",
+        "Personal storage"
+      ],
+      [
+        "Kitchen",
+        "Food, utensils, supplies",
+        "Pantry bins, drawer dividers, racks",
+        "Food and prep storage"
+      ],
+      [
+        "Bathroom",
+        "Toiletries, towels",
+        "Over-toilet shelf, baskets, holders",
+        "Wash-space storage"
+      ],
+      [
+        "Entryway / mudroom",
+        "Coats, shoes, bags",
+        "Hooks, cubbies, bench, baskets",
+        "Drop-zone storage"
+      ],
+      [
+        "Laundry / utility",
+        "Cleaning, laundry, tools",
+        "Caddy, hamper, shelf, bins",
+        "Behind-the-scenes storage"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Room",
+      "Common items",
+      "Organizer type",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Storage materials",
+        "Organizers use fabric, plastic, metal, wood, and composite; review care on the listing."
+      ],
+      [
+        "Finish and assembly",
+        "Shelves and cabinets vary in finish and how they install; check the product page."
+      ]
+    ],
+    "related": [
+      "category-organization",
+      "room-hallway-mudroom"
+    ],
+    "note": "Room-based reference; organizer dimensions and capacity are listed on each product page."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/storage-by-room-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/storage-by-room-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Room",
+      "unitText": "type",
+      "description": "Reference field: Room."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Common items",
+      "unitText": "type",
+      "description": "Reference field: Common items."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Organizer type",
+      "unitText": "type",
+      "description": "Reference field: Organizer type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
