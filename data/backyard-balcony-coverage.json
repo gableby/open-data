@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "backyard-balcony-coverage",
+    "title": "Backyard, Deck & Balcony Coverage",
+    "group": "room",
+    "audience": "Anyone mapping outdoor living pieces to the catalog.",
+    "description": "What backyard, deck, and balcony spaces cover — outdoor seating, dining, shade, rugs, planters, and storage.",
+    "url": "https://gableby.com/pages/backyard-balcony-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Seating",
+        "Patio chairs, sofas, loveseats, loungers, benches",
+        "Outdoor relaxing",
+        "Measure the footprint"
+      ],
+      [
+        "Dining",
+        "Outdoor tables, chair sets, bistro and bar sets",
+        "Meals outside",
+        "Scale to open-air space"
+      ],
+      [
+        "Shade & ground",
+        "Umbrellas, outdoor rugs, cushions",
+        "Cover and soft finish",
+        "Match to seating"
+      ],
+      [
+        "Plants & storage",
+        "Planters, lanterns, deck boxes, storage benches",
+        "Plants and outdoor items",
+        "Check off-season storage"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Wicker and rattan (outdoor)",
+        "Woven outdoor furniture; review weather suitability and care on the listing."
+      ],
+      [
+        "Metal",
+        "Frames and tables may use aluminum or steel; finish and weather care vary by product."
+      ],
+      [
+        "Fabric and mesh",
+        "Cushions and sling seats use outdoor textiles; check the listing for care and drying."
+      ]
+    ],
+    "related": [
+      "category-patio-outdoor",
+      "room-living-room"
+    ],
+    "note": "Reference outdoor layout; weather suitability, care, and dimensions are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/backyard-balcony-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/backyard-balcony-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
