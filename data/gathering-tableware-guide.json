@@ -1,0 +1,95 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "gathering-tableware-guide",
+    "title": "Gathering Tableware Guide",
+    "group": "reference",
+    "audience": "Anyone setting a table for guests and gatherings.",
+    "description": "How place settings and serveware scale with guest count for home gatherings, for planning tables for everyday meals and parties.",
+    "url": "https://gableby.com/pages/gathering-tableware-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "settings",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "2",
+        "2 settings",
+        "1 shared platter or bowl",
+        "Intimate meal"
+      ],
+      [
+        "4",
+        "4 settings",
+        "Platter plus serving bowls",
+        "Everyday gathering"
+      ],
+      [
+        "6",
+        "6 settings",
+        "Serving pieces for main and sides",
+        "Family dinner"
+      ],
+      [
+        "8",
+        "8 settings",
+        "Larger serveware and extra glasses",
+        "Larger gathering"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Guests",
+      "Place settings",
+      "Serveware",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Dinnerware materials",
+        "Plates and bowls vary by ceramic, stoneware, glass, and plastic; review care on the listing."
+      ],
+      [
+        "Serveware and flatware",
+        "Serving pieces and utensils vary in material; review the product page."
+      ]
+    ],
+    "related": [
+      "room-dining-room",
+      "ref-dining-table-seats"
+    ],
+    "note": "Reference setup by guest count; pack counts, materials, and table fit are confirmed on the product listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/gathering-tableware-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/gathering-tableware-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Guests",
+      "unitText": "settings",
+      "description": "Reference field: Guests."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Place settings",
+      "unitText": "settings",
+      "description": "Reference field: Place settings."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Serveware",
+      "unitText": "settings",
+      "description": "Reference field: Serveware."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "settings",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
