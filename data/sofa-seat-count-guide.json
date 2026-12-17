@@ -1,0 +1,95 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "sofa-seat-count-guide",
+    "title": "Sofa Seat Count Guide",
+    "group": "reference",
+    "audience": "Anyone matching seating size to a living room.",
+    "description": "Common nominal widths by sofa seat count, from armchair to four-seat sofa, for comparing a seating group to the room.",
+    "url": "https://gableby.com/pages/sofa-seat-count-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "inches",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Armchair",
+        "28–36",
+        "1",
+        "Single seat"
+      ],
+      [
+        "Loveseat",
+        "48–64",
+        "2",
+        "Two-seat compact sofa"
+      ],
+      [
+        "Sofa",
+        "64–88",
+        "3",
+        "Common three-seat sofa"
+      ],
+      [
+        "Four-seat / large sofa",
+        "88–110",
+        "4",
+        "Large seating group"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Seating type",
+      "Nominal width (in)",
+      "Typical seats",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Upholstery",
+        "Sofa fabrics differ in texture and feel; check the listing's fabric and care notes."
+      ],
+      [
+        "Frame and legs",
+        "Frames and legs may be wood, metal, or composite; review assembly on the product page."
+      ]
+    ],
+    "related": [
+      "room-living-room",
+      "ref-rug-layout-sizes"
+    ],
+    "note": "Nominal reference ranges; actual width, depth, and arm size vary by product and are listed on the product page."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/sofa-seat-count-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/sofa-seat-count-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Seating type",
+      "unitText": "inches",
+      "description": "Reference field: Seating type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal width (in)",
+      "unitText": "inches",
+      "description": "Reference field: Nominal width (in)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical seats",
+      "unitText": "inches",
+      "description": "Reference field: Typical seats."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "inches",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
