@@ -1,0 +1,93 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "home-improvement-category-facts",
+    "title": "Home Improvement Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping tools, storage, and maintenance basics to the catalog.",
+    "description": "What the home improvement category covers — tools, storage, and maintenance basics for upkeep and around-the-house projects.",
+    "url": "https://gableby.com/pages/home-improvement-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Hardware & basics",
+        "Household hardware and repair essentials",
+        "Upkeep and small fixes",
+        "Match to the project"
+      ],
+      [
+        "Fixtures & fittings",
+        "Kitchen and bath fixture and accessory pieces",
+        "Wash and cook spaces",
+        "Check compatibility"
+      ],
+      [
+        "Maintenance storage",
+        "Organization and storage for tools and supplies",
+        "Holding upkeep items",
+        "Fit to utility space"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Metal",
+        "Hardware and fittings commonly use metal; review finish and size on the listing."
+      ],
+      [
+        "Plastic and composite",
+        "Some fittings and storage use plastic or composite; check the product page."
+      ],
+      [
+        "Wood",
+        "Some storage and trim pieces use wood; review finish and care on the listing."
+      ]
+    ],
+    "related": [
+      "ref-storage-by-room",
+      "category-organization"
+    ],
+    "note": "Reference grouping by home project; dimensions, compatibility, and install notes are stated on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-improvement-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-improvement-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
