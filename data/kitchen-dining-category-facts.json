@@ -1,0 +1,109 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "kitchen-dining-category-facts",
+    "title": "Kitchen & Dining Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping cookware, tableware, and serveware to the catalog.",
+    "description": "What the kitchen and dining category covers — cookware, serveware, tableware, drinkware, and food storage for everyday U.S. homes.",
+    "url": "https://gableby.com/pages/kitchen-dining-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Cookware & bakeware",
+        "Skillets, saucepans, stockpots, baking sheets",
+        "Cooking and baking",
+        "Match to hob and oven use"
+      ],
+      [
+        "Serveware",
+        "Platters, bowls, casseroles, utensil sets",
+        "Sharing dishes",
+        "Follow the meal being served"
+      ],
+      [
+        "Tableware",
+        "Plates, salad plates, bowls, placemats, linens",
+        "Everyday and place settings",
+        "Plan one setting per guest"
+      ],
+      [
+        "Drinkware",
+        "Mugs, cups, tumblers, wine glasses, sets",
+        "Drinks at the table",
+        "Match to the setting and occasion"
+      ],
+      [
+        "Food storage",
+        "Canisters, sealed containers, pantry organizers",
+        "Keeping food and staples",
+        "Fit to pantry or cabinet space"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Stainless steel",
+        "Common in cookware and some serveware; finish and care vary by listing."
+      ],
+      [
+        "Ceramic and stoneware",
+        "Used in plates, bowls, and bakeware; review glaze and care on the product page."
+      ],
+      [
+        "Glass",
+        "For drinkware, storage, and some bakeware; check listing for heat and care notes."
+      ],
+      [
+        "Wood and bamboo",
+        "Boards, utensils, and serve pieces; review washing and care on the listing."
+      ]
+    ],
+    "related": [
+      "room-kitchen",
+      "ref-gathering-tableware"
+    ],
+    "note": "Reference grouping by cooking and table use; dimensions, pack counts, and care are stated on the product listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-dining-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-dining-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
