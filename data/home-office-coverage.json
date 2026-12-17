@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "home-office-coverage",
+    "title": "Home Office Coverage",
+    "group": "room",
+    "audience": "Anyone mapping work-from-home pieces to the catalog.",
+    "description": "What the home office covers — desks, seating, task lighting, storage, and organization for focused work.",
+    "url": "https://gableby.com/pages/home-office-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Desks & surfaces",
+        "Desks, vanities, work surfaces",
+        "Focused work",
+        "Leave chair pull-out room"
+      ],
+      [
+        "Seating",
+        "Chairs suited to the desk",
+        "Work hours",
+        "Pair with desk height"
+      ],
+      [
+        "Task light",
+        "Desk and task lamps",
+        "Light on the work surface",
+        "Position over the desk"
+      ],
+      [
+        "Storage & organization",
+        "Shelf, drawer, paper organizers",
+        "Papers and supplies",
+        "Group by use"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Wood and composite",
+        "Desks and shelving may be wood or composite; review finish and size on the listing."
+      ],
+      [
+        "Metal",
+        "Frames and legs may use metal; review assembly on the product page."
+      ],
+      [
+        "Upholstered",
+        "Desk seating uses upholstered pads and backs; check fabric and care on the listing."
+      ]
+    ],
+    "related": [
+      "category-lighting",
+      "category-organization"
+    ],
+    "note": "Reference workspace layout; desk and chair dimensions and adjustability are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-office-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-office-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
