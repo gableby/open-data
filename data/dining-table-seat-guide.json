@@ -1,0 +1,95 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "dining-table-seat-guide",
+    "title": "Dining Table Seat Guide",
+    "group": "reference",
+    "audience": "Anyone planning a dining table and seating for guests.",
+    "description": "Nominal table sizes and seating by guest count, with approximate edge room per person, for planning a dining set.",
+    "url": "https://gableby.com/pages/dining-table-seat-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "inches",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "2",
+        "Up to 36 in",
+        "Round or small square",
+        "Intimate two-place table"
+      ],
+      [
+        "4",
+        "48–60 in",
+        "Rectangular or round",
+        "Everyday four-seat table"
+      ],
+      [
+        "6",
+        "60–72 in",
+        "Rectangular",
+        "Six-seat family table"
+      ],
+      [
+        "8",
+        "72–96 in",
+        "Long rectangular",
+        "Eight-seat gathering table"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Guests",
+      "Nominal table size",
+      "Shape / setup",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Table tops",
+        "Dining tables come in wood, wood-look, glass, and composite styles; review the listing."
+      ],
+      [
+        "Chairs and benches",
+        "Seating may be wood, metal, or upholstered; review finish and care on the product page."
+      ]
+    ],
+    "related": [
+      "room-dining-room",
+      "ref-gathering-tableware"
+    ],
+    "note": "Nominal reference ranges; plan about 24 in of edge per guest and confirm the table dimensions and room clearance on the listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-table-seat-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-table-seat-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Guests",
+      "unitText": "inches",
+      "description": "Reference field: Guests."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal table size",
+      "unitText": "inches",
+      "description": "Reference field: Nominal table size."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shape / setup",
+      "unitText": "inches",
+      "description": "Reference field: Shape / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "inches",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
