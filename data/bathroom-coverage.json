@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "bathroom-coverage",
+    "title": "Bathroom Coverage",
+    "group": "room",
+    "audience": "Anyone mapping bathroom pieces to the catalog.",
+    "description": "What the bathroom covers — bath textiles, accessories, storage, mirrors, and fixtures for the wash space.",
+    "url": "https://gableby.com/pages/bathroom-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Bath textiles",
+        "Towels, bath rugs, shower curtains, linens",
+        "Wash space",
+        "Match fixture and layout"
+      ],
+      [
+        "Accessories",
+        "Holders, dispensers, hooks, accessory sets",
+        "Vanity and wall pieces",
+        "Group by the same wall"
+      ],
+      [
+        "Storage & mirrors",
+        "Over-the-toilet storage, shelves, mirrors",
+        "Wash-space storage",
+        "Measure the wall space"
+      ],
+      [
+        "Fixtures & fittings",
+        "Shower and bath fixture and accessory pieces",
+        "The wash space",
+        "Check compatibility"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Cotton and blends",
+        "Towels and linens commonly use cotton or blends; weave varies by listing."
+      ],
+      [
+        "Metal and plastic",
+        "Holders and dispensers may use metal or plastic; review finish and compatibility."
+      ],
+      [
+        "Wood and composite",
+        "Some storage and shelves use wood or composite; review the product page."
+      ]
+    ],
+    "related": [
+      "category-bedding-bath",
+      "category-home-improvement"
+    ],
+    "note": "Reference wash-space layout; fixture compatibility, dimensions, and care are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bathroom-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/bathroom-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
