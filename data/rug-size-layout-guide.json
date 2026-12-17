@@ -1,0 +1,101 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "rug-size-layout-guide",
+    "title": "Rug Size & Layout Guide",
+    "group": "reference",
+    "audience": "Anyone matching a rug size to a seating group or room.",
+    "description": "Common nominal rug sizes by room and use, from runners to large living-room rugs, for laying rugs under furniture.",
+    "url": "https://gableby.com/pages/rug-size-layout-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "feet",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Runner",
+        "24–30 in wide × 60–96 in long",
+        "Hallway or bedside",
+        "Narrow walkway runner"
+      ],
+      [
+        "Small living room",
+        "5 ft × 8 ft",
+        "Under a compact seating group",
+        "Smaller group"
+      ],
+      [
+        "Medium living room",
+        "8 ft × 10 ft",
+        "Under main sofa and chairs",
+        "Common living-room rug"
+      ],
+      [
+        "Large living room",
+        "9 ft × 12 ft",
+        "Under a large group or sectional",
+        "Open-plan room"
+      ],
+      [
+        "Dining",
+        "6 ft × 9 ft to 8 ft × 10 ft",
+        "Under table and chairs",
+        "Chair legs on the rug"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Use",
+      "Nominal size",
+      "Placement",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Rug fibers and weaves",
+        "Rugs use various fibers and constructions; review pile and care on the listing."
+      ],
+      [
+        "Backing and pads",
+        "Rug pads and backing vary by product; check the product page for fit and care."
+      ]
+    ],
+    "related": [
+      "room-living-room",
+      "ref-sofa-seat-count"
+    ],
+    "note": "Nominal reference sizes; confirm the rug dimensions and the furniture group layout on the listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/rug-size-layout-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/rug-size-layout-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Use",
+      "unitText": "feet",
+      "description": "Reference field: Use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal size",
+      "unitText": "feet",
+      "description": "Reference field: Nominal size."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Placement",
+      "unitText": "feet",
+      "description": "Reference field: Placement."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "feet",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
