@@ -1,0 +1,107 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "mattress-size-guide",
+    "title": "Mattress Size Guide",
+    "group": "reference",
+    "audience": "Anyone matching a mattress, frame, and bedding size.",
+    "description": "Nominal mattress sizes used across U.S. bedding and beds, with width and length in inches for comparing frames and sheets.",
+    "url": "https://gableby.com/pages/mattress-size-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "inches",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Twin",
+        "38",
+        "75",
+        "Standard single / kids' room"
+      ],
+      [
+        "Twin XL",
+        "38",
+        "80",
+        "Extra-long single"
+      ],
+      [
+        "Full",
+        "54",
+        "75",
+        "Full-size double"
+      ],
+      [
+        "Queen",
+        "60",
+        "80",
+        "Common two-adult size"
+      ],
+      [
+        "King",
+        "76",
+        "80",
+        "Widest standard pair"
+      ],
+      [
+        "California King",
+        "72",
+        "84",
+        "Longer narrow king"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Mattress",
+      "Width (in)",
+      "Length (in)",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Frame materials",
+        "Bed frames come in wood, metal, and upholstered styles; finish and assembly vary by listing."
+      ],
+      [
+        "Bedding fabrics",
+        "Sheets and layers use various weaves and blends; review fabric and care on the product page."
+      ]
+    ],
+    "related": [
+      "room-bedroom",
+      "ref-bedding-pillow-sizing"
+    ],
+    "note": "Nominal industry sizes for reference; always confirm the mattress depth and the frame or bedding dimensions on the product listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/mattress-size-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/mattress-size-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Mattress",
+      "unitText": "inches",
+      "description": "Reference field: Mattress."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Width (in)",
+      "unitText": "inches",
+      "description": "Reference field: Width (in)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Length (in)",
+      "unitText": "inches",
+      "description": "Reference field: Length (in)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "inches",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
