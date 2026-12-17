@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "hallway-mudroom-coverage",
+    "title": "Hallway & Mudroom Coverage",
+    "group": "room",
+    "audience": "Anyone mapping entry and transition pieces to the catalog.",
+    "description": "What the hallway and mudroom cover — seating, hooks, storage, organization, and lighting for entry and transition spaces.",
+    "url": "https://gableby.com/pages/hallway-mudroom-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Drop-zone seating",
+        "Benches, shoe storage",
+        "Entryway sitting",
+        "Start with a drop spot"
+      ],
+      [
+        "Hooks & organizers",
+        "Wall hooks, hanging organizers, entryway pieces",
+        "Outerwear and bags",
+        "Keep the passage clear"
+      ],
+      [
+        "Storage",
+        "Cubbies, baskets, cabinets",
+        "Shoes, bags, outerwear",
+        "Store everyday items in reach"
+      ],
+      [
+        "Lighting",
+        "Entryway and hallway light",
+        "Arrival and passage",
+        "Light the route"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Wood and composite",
+        "Benches and cubbies may be wood or composite; review finish on the listing."
+      ],
+      [
+        "Metal and wire",
+        "Hooks and racks may use metal or wire; review finish and assembly on the product page."
+      ],
+      [
+        "Fabric and basket materials",
+        "Baskets and organizers may use fabric or woven materials; review care on the listing."
+      ]
+    ],
+    "related": [
+      "category-organization",
+      "room-laundry-utility"
+    ],
+    "note": "Reference entryway layout; organizer dimensions and install type are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/hallway-mudroom-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/hallway-mudroom-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
