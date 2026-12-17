@@ -1,0 +1,103 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "furniture-category-facts",
+    "title": "Furniture Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping furniture types to the catalog.",
+    "description": "What the Gableby furniture category covers — seating, beds, tables, storage, and accent pieces for U.S. homes.",
+    "url": "https://gableby.com/pages/furniture-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Seating",
+        "Armchair 28–36 in · loveseat 48–64 in · sofa 64–88 in",
+        "Main gathering space",
+        "Nominal widths; confirm listing dimensions"
+      ],
+      [
+        "Beds",
+        "Twin to King frames sized to the mattress",
+        "Bedroom rest",
+        "Pair frame with the mattress size"
+      ],
+      [
+        "Tables",
+        "Coffee, side, console, and dining tables",
+        "Surfaces beside seating and meals",
+        "Scale to the room and seating"
+      ],
+      [
+        "Storage & media",
+        "Bookshelves, TV stands, accent cabinets, sideboards",
+        "Holding media, books, and everyday items",
+        "Measure wall and opening first"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Upholstered",
+        "Fabric-covered seating and headboards differ in texture and feel; check the listing's fabric and care notes."
+      ],
+      [
+        "Wood and wood-look",
+        "Tables, frames, and shelving come in wood and wood-finish styles; grain and finish vary by product."
+      ],
+      [
+        "Metal",
+        "Frames, legs, and shelving may use metal; check the listing for finish and how it is assembled."
+      ],
+      [
+        "Rattan / wicker",
+        "Woven pieces suit casual, airy styles; review care and indoor-outdoor suitability on the listing."
+      ]
+    ],
+    "related": [
+      "room-living-room",
+      "room-bedroom"
+    ],
+    "note": "Nominal reference ranges for planning; actual width, depth, and assembly vary by product and are listed on the product page."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/furniture-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/furniture-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
