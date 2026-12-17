@@ -1,0 +1,109 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "pet-supplies-category-facts",
+    "title": "Pet Supplies Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping pet beds, feeding, and essentials to the catalog.",
+    "description": "What the pet supplies category covers — beds, bowls, carriers, toys, grooming, and everyday essentials for dogs, cats, and small pets.",
+    "url": "https://gableby.com/pages/pet-supplies-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Resting",
+        "Beds, blankets, crate pads, perches, hammocks",
+        "Sleeping and resting",
+        "Measure the pet first"
+      ],
+      [
+        "Feeding",
+        "Bowls, feeding mats, water bowls, sealed food containers",
+        "Meals and water",
+        "Match to animal and home"
+      ],
+      [
+        "Carry & safety",
+        "Carriers, mats, gates, harnesses, travel beds",
+        "Transport and safety",
+        "Check fit and listing details"
+      ],
+      [
+        "Play & care",
+        "Toys, grooming brushes, scratching posts, litter accessories",
+        "Play and upkeep",
+        "Group by animal routine"
+      ],
+      [
+        "Animal groups",
+        "Supplies for dogs, cats, birds, fish, small pets",
+        "Different household animals",
+        "Choose by species and size"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Fabric and plush",
+        "Beds, blankets, and toys may use fabric or plush; review washability on the listing."
+      ],
+      [
+        "Plastic and melamine",
+        "Bowls and some carriers use plastic or melamine; check the product page for care."
+      ],
+      [
+        "Wood and sisal",
+        "Scratching posts and perches may use wood or sisal; review durability on the listing."
+      ],
+      [
+        "Metal and wire",
+        "Crates and gates may use metal or wire; review finish and assembly on the product page."
+      ]
+    ],
+    "related": [
+      "ref-pet-bed-size",
+      "room-living-room"
+    ],
+    "note": "Reference grouping by pet routine; dimensions, fit, and care are stated on each product listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-supplies-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-supplies-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
