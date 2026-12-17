@@ -1,0 +1,109 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "organization-category-facts",
+    "title": "Organization Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping storage and organizers to the catalog.",
+    "description": "What the organization category covers — closet, pantry, drawer, under-bed, entryway, and household storage that fits the space.",
+    "url": "https://gableby.com/pages/organization-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Closet & wardrobe",
+        "Organizers, shelves, hanging pieces, shoe racks, dividers",
+        "Clothing and footwear",
+        "Measure closet opening first"
+      ],
+      [
+        "Pantry & food",
+        "Bins, canisters, spice racks, sealed storage",
+        "Food and staples",
+        "Fit to shelf and cabinet"
+      ],
+      [
+        "Drawer & cabinet",
+        "Organizers, dividers, trays, small-part storage",
+        "Small items and utensils",
+        "Match to drawer dimensions"
+      ],
+      [
+        "Under-bed & entryway",
+        "Bins, hooks, benches, drop-zone pieces",
+        "Off-season and daily items",
+        "Free-standing suits rentals"
+      ],
+      [
+        "Household",
+        "Baskets, crates, boxes, hampers, utility organizers",
+        "General storage",
+        "Group by what it holds"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Fabric and non-woven",
+        "Bins, hampers, and organizers may use fabric or non-woven materials; review care on the listing."
+      ],
+      [
+        "Wood and composite",
+        "Shelves and cabinets come in wood or composite finishes; check the product page."
+      ],
+      [
+        "Metal and wire",
+        "Racks and shelves may use metal or wire; review finish and assembly on the listing."
+      ],
+      [
+        "Plastic and acrylic",
+        "Used in drawers, bins, and dividers; clarity and durability vary by product."
+      ]
+    ],
+    "related": [
+      "ref-storage-by-room",
+      "room-hallway-mudroom"
+    ],
+    "note": "Reference grouping by stored item; dimensions and capacity are listed on each product page."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/organization-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/organization-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
