@@ -1,0 +1,95 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "pet-bed-size-guide",
+    "title": "Pet Bed Size Guide",
+    "group": "reference",
+    "audience": "Anyone choosing a bed for a dog, cat, or small pet.",
+    "description": "General pet bed sizes by pet size, for choosing a resting bed that fits the animal when it stretches and curls.",
+    "url": "https://gableby.com/pages/pet-bed-size-guide",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "inches",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Small",
+        "Up to 24",
+        "Toy and small pets",
+        "Small curled resting bed"
+      ],
+      [
+        "Medium",
+        "24–34",
+        "Medium pets",
+        "Everyday resting bed"
+      ],
+      [
+        "Large",
+        "34–44",
+        "Large pets",
+        "Roomier stretching bed"
+      ],
+      [
+        "X-Large",
+        "44 and up",
+        "Extra-large pets",
+        "Wide resting bed"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Bed size",
+      "Nominal length (in)",
+      "Pet profile",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Bed fabrics",
+        "Pet beds use various outer fabrics and plush; review washability on the listing."
+      ],
+      [
+        "Fill and base",
+        "Beds use internal fill and base materials; review durability and care on the product page."
+      ]
+    ],
+    "related": [
+      "category-pet-supplies",
+      "room-living-room"
+    ],
+    "note": "Nominal reference ranges; measure the pet and confirm the bed dimensions on the product listing."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-bed-size-guide.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-bed-size-guide.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Bed size",
+      "unitText": "inches",
+      "description": "Reference field: Bed size."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal length (in)",
+      "unitText": "inches",
+      "description": "Reference field: Nominal length (in)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pet profile",
+      "unitText": "inches",
+      "description": "Reference field: Pet profile."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "inches",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
