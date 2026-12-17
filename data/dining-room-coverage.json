@@ -1,0 +1,99 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "dining-room-coverage",
+    "title": "Dining Room Coverage",
+    "group": "room",
+    "audience": "Anyone mapping dining-room pieces to the catalog.",
+    "description": "What the dining room covers — tables, seating, serveware, place settings, and lighting for meals and gatherings.",
+    "url": "https://gableby.com/pages/dining-room-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Tables & seating",
+        "Dining tables, chairs, benches, bar stools",
+        "Meals and gatherings",
+        "Leave chair pull-out space"
+      ],
+      [
+        "Place settings",
+        "Dinnerware, flatware, glassware, placemats, linens",
+        "Per-guest settings",
+        "One setting per guest"
+      ],
+      [
+        "Serving",
+        "Platters, bowls, serving pieces, tableware storage",
+        "Shared dishes",
+        "Follow the meal"
+      ],
+      [
+        "Lighting",
+        "Chandeliers, pendants, task or ambient light",
+        "Light over the table",
+        "Match table width"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Wood and wood-look",
+        "Tables and chairs commonly use wood or wood-finish styles; grain varies by product."
+      ],
+      [
+        "Metal",
+        "Frames, legs, and lighting may use metal; review finish on the listing."
+      ],
+      [
+        "Ceramic, glass, and flatware",
+        "Plates, bowls, and drinkware vary by material; review care on the product page."
+      ]
+    ],
+    "related": [
+      "category-kitchen-dining",
+      "ref-dining-table-seats"
+    ],
+    "note": "Reference room layout; table dimensions, clearance, and place-setting counts are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-room-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-room-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
