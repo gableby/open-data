@@ -1,0 +1,109 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "home-decor-category-facts",
+    "title": "Home Décor Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping décor, textiles, and wall pieces to the catalog.",
+    "description": "What the home décor category covers — rugs, mirrors, wall art, textiles, candles, vases, and decorative accents that tie a room together.",
+    "url": "https://gableby.com/pages/home-decor-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Rugs & mirrors",
+        "Area and runner rugs, accent and wall mirrors",
+        "Grounding and reflecting",
+        "Scale to the furniture"
+      ],
+      [
+        "Wall décor",
+        "Art, frames, shelves, panels, clocks, tapestries",
+        "Wall styling",
+        "Match to wall size"
+      ],
+      [
+        "Textiles",
+        "Throw pillows, throws, table runners, textiles",
+        "Soft layers",
+        "Layer with the furniture"
+      ],
+      [
+        "Accent pieces",
+        "Vases, candle holders, trays, baskets, poufs",
+        "Finishing objects",
+        "Group by one palette"
+      ],
+      [
+        "Fragrance & ambient",
+        "Candles and decorative accent styling",
+        "Ambient décor",
+        "Choose by the room"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Textiles and yarn",
+        "Rugs, pillows, and throws use various yarns and weaves; check the listing for care."
+      ],
+      [
+        "Wood and composite",
+        "Frames, shelves, and mirrors may use wood or composite; review the product page."
+      ],
+      [
+        "Glass and ceramic",
+        "Vases and accent pieces may be glass or ceramic; check listing for weight and care."
+      ],
+      [
+        "Metal",
+        "Frames, holders, and trays may use metal; finish varies by product."
+      ]
+    ],
+    "related": [
+      "ref-rug-layout-sizes",
+      "room-bedroom"
+    ],
+    "note": "Reference grouping by décor role; dimensions, hanging details, and care are stated on the product listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-decor-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-decor-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
