@@ -1,0 +1,103 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "living-room-coverage",
+    "title": "Living Room Coverage",
+    "group": "room",
+    "audience": "Anyone mapping living-room pieces to the catalog.",
+    "description": "What the living room covers — seating, surfaces, media, rugs, lighting, and décor for the main gathering space.",
+    "url": "https://gableby.com/pages/living-room-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Seating",
+        "Sofas, loveseats, armchairs, accent chairs, ottomans",
+        "Main gathering space",
+        "Arrange around conversation"
+      ],
+      [
+        "Surfaces",
+        "Coffee tables, side tables, console tables",
+        "Reach and display",
+        "Match to sofa size"
+      ],
+      [
+        "Media & storage",
+        "TV stands, bookshelves, accent cabinets",
+        "Media and everyday items",
+        "Measure wall and opening"
+      ],
+      [
+        "Comfort & layering",
+        "Rugs, throws, pillows, ambient or accent light",
+        "Soft finish and glow",
+        "Layer after seating"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Upholstered",
+        "Seating and soft pieces differ in fabric and feel; check the listing's fabric and care notes."
+      ],
+      [
+        "Wood and wood-look",
+        "Tables and shelving come in wood or wood-finish styles; grain varies by product."
+      ],
+      [
+        "Metal",
+        "Frames and legs may use metal; review finish and assembly on the listing."
+      ],
+      [
+        "Rattan / wicker",
+        "Woven pieces suit casual styles; review care and indoor-outdoor suitability."
+      ]
+    ],
+    "related": [
+      "category-furniture",
+      "ref-sofa-seat-count"
+    ],
+    "note": "Reference room layout; furniture dimensions and assembly are listed on each product page."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/living-room-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/living-room-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
