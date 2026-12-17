@@ -1,0 +1,93 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "laundry-utility-coverage",
+    "title": "Laundry & Utility Room Coverage",
+    "group": "room",
+    "audience": "Anyone mapping laundry and utility pieces to the catalog.",
+    "description": "What the laundry and utility room covers — hampers, storage, cleaning organization, and drying pieces for behind-the-scenes spaces.",
+    "url": "https://gableby.com/pages/laundry-utility-coverage",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Laundry",
+        "Hampers, sorters, bags",
+        "Clean and dirty clothes",
+        "Sort by load"
+      ],
+      [
+        "Cleaning storage",
+        "Caddies, bins, racks",
+        "Supplies and tools",
+        "Keep in a labeled bin"
+      ],
+      [
+        "Utility organization",
+        "Shelves, bins, containers",
+        "Household essentials",
+        "Fit to wall or floor"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Fabric and non-woven",
+        "Hampers and bags may use fabric or non-woven materials; review care on the listing."
+      ],
+      [
+        "Plastic and metal",
+        "Bins, caddies, and racks may use plastic or metal; review the product page."
+      ],
+      [
+        "Wood and composite",
+        "Some utility shelves use wood or composite; review finish on the listing."
+      ]
+    ],
+    "related": [
+      "category-organization",
+      "room-hallway-mudroom"
+    ],
+    "note": "Reference utility layout; hamper capacity, dimensions, and material are on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/laundry-utility-coverage.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/laundry-utility-coverage.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
