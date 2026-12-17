@@ -1,0 +1,93 @@
+{
+  "schema": "gableby-open-data/1.0",
+  "entry": {
+    "handle": "party-supplies-category-facts",
+    "title": "Party Supplies Category Facts",
+    "group": "category",
+    "audience": "Anyone mapping gathering and celebration supplies to the catalog.",
+    "description": "What the party supplies category covers — tableware, décor, balloons, and favors for gatherings and celebrations in U.S. homes.",
+    "url": "https://gableby.com/pages/party-supplies-category-facts",
+    "version": "1.0.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "unit": "type",
+    "scope": "United States (50 states)",
+    "verified": "2026-12-17",
+    "rows": [
+      [
+        "Party tableware",
+        "Plates, cups, napkins, place settings",
+        "Event meals and drinks",
+        "One setting per guest"
+      ],
+      [
+        "Décor & balloons",
+        "Table and room décor, balloons, accents",
+        "Celebration styling",
+        "Group by event theme"
+      ],
+      [
+        "Favors & finishing",
+        "Treats, favors, small accessories",
+        "Guest takeaways",
+        "Match to the occasion"
+      ]
+    ],
+    "columns": 4,
+    "headers": [
+      "Piece type",
+      "Nominal spec / setup",
+      "Typical use",
+      "General reference"
+    ],
+    "materials": [
+      [
+        "Paper and paperboard",
+        "Plates, cups, and napkins may be paper; review pack details on the listing."
+      ],
+      [
+        "Reusable dinnerware",
+        "Some event pieces are reusable; check material and care on the product page."
+      ],
+      [
+        "Foil and plastic",
+        "Decorations and serve pieces may use foil or plastic; review on the listing."
+      ]
+    ],
+    "related": [
+      "ref-gathering-tableware",
+      "category-kitchen-dining"
+    ],
+    "note": "Reference grouping by event role; pack counts, materials, and reusability are stated on the listings."
+  },
+  "distribution": {
+    "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/party-supplies-category-facts.csv",
+    "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/party-supplies-category-facts.json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Piece type",
+      "unitText": "type",
+      "description": "Reference field: Piece type."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nominal spec / setup",
+      "unitText": "type",
+      "description": "Reference field: Nominal spec / setup."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Typical use",
+      "unitText": "type",
+      "description": "Reference field: Typical use."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General reference",
+      "unitText": "type",
+      "description": "Reference field: General reference."
+    }
+  ]
+}
