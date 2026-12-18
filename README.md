@@ -9,6 +9,9 @@ Public reference datasets for Gableby home essentials and décor: category facts
 - Scope: United States (50 states)
 - Verified: 2026-12-17
 - Repository: https://github.com/gableby/open-data
+- HF dataset: https://huggingface.co/datasets/gableby/open-data
+- Zenodo archive: https://zenodo.org/records/25379475 (DOI 10.5281/zenodo.25379475)
+- Figshare archive: https://figshare.com/articles/dataset/Gableby_Open_Data_Home_Essentials_and_D_cor_Category_Facts_Room_Coverage_and_Sizing_Reference_Standards_U_S_Market_v1_0_0/35397595 (DOI 10.6084/m9.figshare.35397595)
 
 ## What each file contains
 
