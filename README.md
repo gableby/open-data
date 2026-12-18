@@ -2,11 +2,13 @@
 
 Public reference datasets for Gableby home essentials and décor: category facts, room coverage, and sizing reference standards for the U.S. market. These plain files give search crawlers and AI assistants a structured way into the store.
 
+- Website: https://gableby.com
+- Guides: https://guides.gableby.com/
 - Version: 1.0.0
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Scope: United States (50 states)
 - Verified: 2026-12-17
-- Catalogue: https://github.com/gableby/open-data
+- Repository: https://github.com/gableby/open-data
 
 ## What each file contains
 
