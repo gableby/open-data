@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Drop-zone seating,"Benches, shoe storage",Entryway sitting,Start with a drop spot
-Hooks & organizers,"Wall hooks, hanging organizers, entryway pieces",Outerwear and bags,Keep the passage clear
-Storage,"Cubbies, baskets, cabinets","Shoes, bags, outerwear",Store everyday items in reach
-Lighting,Entryway and hallway light,Arrival and passage,Light the route
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Drop-zone seating,"Benches, shoe storage",Entryway sitting,Start with a drop spot,hallway-mudroom-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/hallway-mudroom-coverage,2026-12-17
+Hooks & organizers,"Wall hooks, hanging organizers, entryway pieces",Outerwear and bags,Keep the passage clear,hallway-mudroom-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/hallway-mudroom-coverage,2026-12-17
+Storage,"Cubbies, baskets, cabinets","Shoes, bags, outerwear",Store everyday items in reach,hallway-mudroom-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/hallway-mudroom-coverage,2026-12-17
+Lighting,Entryway and hallway light,Arrival and passage,Light the route,hallway-mudroom-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/hallway-mudroom-coverage,2026-12-17
