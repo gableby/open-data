@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Seating,"Sofas, loveseats, armchairs, accent chairs, ottomans",Main gathering space,Arrange around conversation
-Surfaces,"Coffee tables, side tables, console tables",Reach and display,Match to sofa size
-Media & storage,"TV stands, bookshelves, accent cabinets",Media and everyday items,Measure wall and opening
-Comfort & layering,"Rugs, throws, pillows, ambient or accent light",Soft finish and glow,Layer after seating
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Seating,"Sofas, loveseats, armchairs, accent chairs, ottomans",Main gathering space,Arrange around conversation,living-room-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/living-room-coverage,2026-12-17
+Surfaces,"Coffee tables, side tables, console tables",Reach and display,Match to sofa size,living-room-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/living-room-coverage,2026-12-17
+Media & storage,"TV stands, bookshelves, accent cabinets",Media and everyday items,Measure wall and opening,living-room-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/living-room-coverage,2026-12-17
+Comfort & layering,"Rugs, throws, pillows, ambient or accent light",Soft finish and glow,Layer after seating,living-room-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/living-room-coverage,2026-12-17
