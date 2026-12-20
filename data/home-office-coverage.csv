@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Desks & surfaces,"Desks, vanities, work surfaces",Focused work,Leave chair pull-out room
-Seating,Chairs suited to the desk,Work hours,Pair with desk height
-Task light,Desk and task lamps,Light on the work surface,Position over the desk
-Storage & organization,"Shelf, drawer, paper organizers",Papers and supplies,Group by use
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Desks & surfaces,"Desks, vanities, work surfaces",Focused work,Leave chair pull-out room,home-office-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/home-office-coverage,2026-12-17
+Seating,Chairs suited to the desk,Work hours,Pair with desk height,home-office-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/home-office-coverage,2026-12-17
+Task light,Desk and task lamps,Light on the work surface,Position over the desk,home-office-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/home-office-coverage,2026-12-17
+Storage & organization,"Shelf, drawer, paper organizers",Papers and supplies,Group by use,home-office-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/home-office-coverage,2026-12-17
