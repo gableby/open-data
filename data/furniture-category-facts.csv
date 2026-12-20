@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Seating,Armchair 28–36 in · loveseat 48–64 in · sofa 64–88 in,Main gathering space,Nominal widths; confirm listing dimensions
-Beds,Twin to King frames sized to the mattress,Bedroom rest,Pair frame with the mattress size
-Tables,"Coffee, side, console, and dining tables",Surfaces beside seating and meals,Scale to the room and seating
-Storage & media,"Bookshelves, TV stands, accent cabinets, sideboards","Holding media, books, and everyday items",Measure wall and opening first
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Seating,Armchair 28–36 in · loveseat 48–64 in · sofa 64–88 in,Main gathering space,Nominal widths; confirm listing dimensions,furniture-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/furniture-category-facts,2026-12-17
+Beds,Twin to King frames sized to the mattress,Bedroom rest,Pair frame with the mattress size,furniture-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/furniture-category-facts,2026-12-17
+Tables,"Coffee, side, console, and dining tables",Surfaces beside seating and meals,Scale to the room and seating,furniture-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/furniture-category-facts,2026-12-17
+Storage & media,"Bookshelves, TV stands, accent cabinets, sideboards","Holding media, books, and everyday items",Measure wall and opening first,furniture-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/furniture-category-facts,2026-12-17
