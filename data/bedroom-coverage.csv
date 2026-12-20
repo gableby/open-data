@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Beds & frames,"Frames, headboards, mattress and base pairings",Rest,Plan the bed first
-Bedding & pillows,"Sheets, duvets, blankets, pillows, layers",Dressing the bed,Match mattress size
-Storage,"Dressers, nightstands, wardrobes, armoires, trunks",Clothing and personal items,Fit around door swing
-Lighting & textiles,"Bedside lamps, window treatments, room textiles",Light and soft finish,Keep light in reach
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Beds & frames,"Frames, headboards, mattress and base pairings",Rest,Plan the bed first,bedroom-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bedroom-coverage,2026-12-17
+Bedding & pillows,"Sheets, duvets, blankets, pillows, layers",Dressing the bed,Match mattress size,bedroom-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bedroom-coverage,2026-12-17
+Storage,"Dressers, nightstands, wardrobes, armoires, trunks",Clothing and personal items,Fit around door swing,bedroom-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bedroom-coverage,2026-12-17
+Lighting & textiles,"Bedside lamps, window treatments, room textiles",Light and soft finish,Keep light in reach,bedroom-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bedroom-coverage,2026-12-17
