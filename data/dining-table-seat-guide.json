@@ -60,7 +60,19 @@
       "room-dining-room",
       "ref-gathering-tableware"
     ],
-    "note": "Nominal reference ranges; plan about 24 in of edge per guest and confirm the table dimensions and room clearance on the listing."
+    "note": "Nominal reference ranges; plan about 24 in of edge per guest and confirm the table dimensions and room clearance on the listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/dining-table-seat-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "dining-table-seat-guide-r01",
+      "dining-table-seat-guide-r02",
+      "dining-table-seat-guide-r03",
+      "dining-table-seat-guide-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-table-seat-guide.csv",
