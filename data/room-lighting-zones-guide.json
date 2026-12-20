@@ -54,7 +54,18 @@
       "category-lighting",
       "room-home-office"
     ],
-    "note": "Role-based reference; bulb output, tone, and compatibility are stated on each fixture listing."
+    "note": "Role-based reference; bulb output, tone, and compatibility are stated on each fixture listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/room-lighting-zones-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "room-lighting-zones-guide-r01",
+      "room-lighting-zones-guide-r02",
+      "room-lighting-zones-guide-r03"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/room-lighting-zones-guide.csv",
