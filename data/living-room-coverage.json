@@ -68,7 +68,19 @@
       "category-furniture",
       "ref-sofa-seat-count"
     ],
-    "note": "Reference room layout; furniture dimensions and assembly are listed on each product page."
+    "note": "Reference room layout; furniture dimensions and assembly are listed on each product page.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/living-room-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "living-room-coverage-r01",
+      "living-room-coverage-r02",
+      "living-room-coverage-r03",
+      "living-room-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/living-room-coverage.csv",
