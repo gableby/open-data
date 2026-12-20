@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Ambient,"Flush mount, pendant, chandelier, floor lamp",Overall room light,General illumination
-Task,"Desk, table, floor, under-focus lamps","Reading, cooking, work",Focused light on a surface
-Accent,"Sconces, spotlights, string lights",Highlighting a feature,Corner or piece accent
-Lamps & shades,"Table, floor, bedside, reading lamps",Portable light sources,Match shade to the lamp
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Ambient,"Flush mount, pendant, chandelier, floor lamp",Overall room light,General illumination,lighting-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/lighting-category-facts,2026-12-17
+Task,"Desk, table, floor, under-focus lamps","Reading, cooking, work",Focused light on a surface,lighting-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/lighting-category-facts,2026-12-17
+Accent,"Sconces, spotlights, string lights",Highlighting a feature,Corner or piece accent,lighting-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/lighting-category-facts,2026-12-17
+Lamps & shades,"Table, floor, bedside, reading lamps",Portable light sources,Match shade to the lamp,lighting-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/lighting-category-facts,2026-12-17
