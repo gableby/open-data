@@ -1,4 +1,4 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Party tableware,"Plates, cups, napkins, place settings",Event meals and drinks,One setting per guest
-Décor & balloons,"Table and room décor, balloons, accents",Celebration styling,Group by event theme
-Favors & finishing,"Treats, favors, small accessories",Guest takeaways,Match to the occasion
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Party tableware,"Plates, cups, napkins, place settings",Event meals and drinks,One setting per guest,party-supplies-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/party-supplies-category-facts,2026-12-17
+Décor & balloons,"Table and room décor, balloons, accents",Celebration styling,Group by event theme,party-supplies-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/party-supplies-category-facts,2026-12-17
+Favors & finishing,"Treats, favors, small accessories",Guest takeaways,Match to the occasion,party-supplies-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/party-supplies-category-facts,2026-12-17
