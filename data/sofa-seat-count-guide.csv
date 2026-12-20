@@ -1,5 +1,5 @@
-Seating type,Nominal width (in),Typical seats,General reference
-Armchair,28–36,1,Single seat
-Loveseat,48–64,2,Two-seat compact sofa
-Sofa,64–88,3,Common three-seat sofa
-Four-seat / large sofa,88–110,4,Large seating group
+Seating type,Nominal width (in),Typical seats,General reference,row_id,source_type,source_ref,source_url,last_verified
+Armchair,28–36,1,Single seat,sofa-seat-count-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/sofa-seat-count-guide,2026-12-17
+Loveseat,48–64,2,Two-seat compact sofa,sofa-seat-count-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/sofa-seat-count-guide,2026-12-17
+Sofa,64–88,3,Common three-seat sofa,sofa-seat-count-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/sofa-seat-count-guide,2026-12-17
+Four-seat / large sofa,88–110,4,Large seating group,sofa-seat-count-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/sofa-seat-count-guide,2026-12-17
