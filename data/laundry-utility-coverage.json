@@ -58,7 +58,18 @@
       "category-organization",
       "room-hallway-mudroom"
     ],
-    "note": "Reference utility layout; hamper capacity, dimensions, and material are on the listings."
+    "note": "Reference utility layout; hamper capacity, dimensions, and material are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/laundry-utility-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "laundry-utility-coverage-r01",
+      "laundry-utility-coverage-r02",
+      "laundry-utility-coverage-r03"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/laundry-utility-coverage.csv",
