@@ -64,7 +64,19 @@
       "ref-room-lighting-zones",
       "room-home-office"
     ],
-    "note": "Role-based reference; bulb type, output, tone, and compatibility are stated on each fixture listing."
+    "note": "Role-based reference; bulb type, output, tone, and compatibility are stated on each fixture listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/lighting-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "lighting-category-facts-r01",
+      "lighting-category-facts-r02",
+      "lighting-category-facts-r03",
+      "lighting-category-facts-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/lighting-category-facts.csv",
