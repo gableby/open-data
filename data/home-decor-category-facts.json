@@ -74,7 +74,20 @@
       "ref-rug-layout-sizes",
       "room-bedroom"
     ],
-    "note": "Reference grouping by décor role; dimensions, hanging details, and care are stated on the product listings."
+    "note": "Reference grouping by décor role; dimensions, hanging details, and care are stated on the product listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/home-decor-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "home-decor-category-facts-r01",
+      "home-decor-category-facts-r02",
+      "home-decor-category-facts-r03",
+      "home-decor-category-facts-r04",
+      "home-decor-category-facts-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-decor-category-facts.csv",
