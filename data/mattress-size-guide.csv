@@ -1,7 +1,7 @@
-Mattress,Width (in),Length (in),General reference
-Twin,38,75,Standard single / kids' room
-Twin XL,38,80,Extra-long single
-Full,54,75,Full-size double
-Queen,60,80,Common two-adult size
-King,76,80,Widest standard pair
-California King,72,84,Longer narrow king
+Mattress,Width (in),Length (in),General reference,row_id,source_type,source_ref,source_url,last_verified
+Twin,38,75,Standard single / kids' room,mattress-size-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
+Twin XL,38,80,Extra-long single,mattress-size-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
+Full,54,75,Full-size double,mattress-size-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
+Queen,60,80,Common two-adult size,mattress-size-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
+King,76,80,Widest standard pair,mattress-size-guide-r05,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
+California King,72,84,Longer narrow king,mattress-size-guide-r06,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/mattress-size-guide,2026-12-17
