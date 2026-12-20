@@ -66,7 +66,20 @@
       "room-living-room",
       "ref-sofa-seat-count"
     ],
-    "note": "Nominal reference sizes; confirm the rug dimensions and the furniture group layout on the listing."
+    "note": "Nominal reference sizes; confirm the rug dimensions and the furniture group layout on the listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/rug-size-layout-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "rug-size-layout-guide-r01",
+      "rug-size-layout-guide-r02",
+      "rug-size-layout-guide-r03",
+      "rug-size-layout-guide-r04",
+      "rug-size-layout-guide-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/rug-size-layout-guide.csv",
