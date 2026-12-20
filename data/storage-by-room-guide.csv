@@ -1,6 +1,6 @@
-Room,Common items,Organizer type,General reference
-Bedroom,"Clothing, linens, off-season","Closet, dresser, under-bed bins",Personal storage
-Kitchen,"Food, utensils, supplies","Pantry bins, drawer dividers, racks",Food and prep storage
-Bathroom,"Toiletries, towels","Over-toilet shelf, baskets, holders",Wash-space storage
-Entryway / mudroom,"Coats, shoes, bags","Hooks, cubbies, bench, baskets",Drop-zone storage
-Laundry / utility,"Cleaning, laundry, tools","Caddy, hamper, shelf, bins",Behind-the-scenes storage
+Room,Common items,Organizer type,General reference,row_id,source_type,source_ref,source_url,last_verified
+Bedroom,"Clothing, linens, off-season","Closet, dresser, under-bed bins",Personal storage,storage-by-room-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/storage-by-room-guide,2026-12-17
+Kitchen,"Food, utensils, supplies","Pantry bins, drawer dividers, racks",Food and prep storage,storage-by-room-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/storage-by-room-guide,2026-12-17
+Bathroom,"Toiletries, towels","Over-toilet shelf, baskets, holders",Wash-space storage,storage-by-room-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/storage-by-room-guide,2026-12-17
+Entryway / mudroom,"Coats, shoes, bags","Hooks, cubbies, bench, baskets",Drop-zone storage,storage-by-room-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/storage-by-room-guide,2026-12-17
+Laundry / utility,"Cleaning, laundry, tools","Caddy, hamper, shelf, bins",Behind-the-scenes storage,storage-by-room-guide-r05,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/storage-by-room-guide,2026-12-17
