@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Tables & seating,"Dining tables, chairs, benches, bar stools",Meals and gatherings,Leave chair pull-out space
-Place settings,"Dinnerware, flatware, glassware, placemats, linens",Per-guest settings,One setting per guest
-Serving,"Platters, bowls, serving pieces, tableware storage",Shared dishes,Follow the meal
-Lighting,"Chandeliers, pendants, task or ambient light",Light over the table,Match table width
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Tables & seating,"Dining tables, chairs, benches, bar stools",Meals and gatherings,Leave chair pull-out space,dining-room-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/dining-room-coverage,2026-12-17
+Place settings,"Dinnerware, flatware, glassware, placemats, linens",Per-guest settings,One setting per guest,dining-room-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/dining-room-coverage,2026-12-17
+Serving,"Platters, bowls, serving pieces, tableware storage",Shared dishes,Follow the meal,dining-room-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/dining-room-coverage,2026-12-17
+Lighting,"Chandeliers, pendants, task or ambient light",Light over the table,Match table width,dining-room-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/dining-room-coverage,2026-12-17
