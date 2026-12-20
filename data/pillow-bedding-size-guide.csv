@@ -1,5 +1,5 @@
-Pillow / sham,Width (in),Length (in),General reference
-Standard,20,26,Standard / Queen bed
-Queen,20,30,Queen bed
-King,20,36,King bed
-Euro sham,26,26,Square decorative sham
+Pillow / sham,Width (in),Length (in),General reference,row_id,source_type,source_ref,source_url,last_verified
+Standard,20,26,Standard / Queen bed,pillow-bedding-size-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pillow-bedding-size-guide,2026-12-17
+Queen,20,30,Queen bed,pillow-bedding-size-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pillow-bedding-size-guide,2026-12-17
+King,20,36,King bed,pillow-bedding-size-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pillow-bedding-size-guide,2026-12-17
+Euro sham,26,26,Square decorative sham,pillow-bedding-size-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pillow-bedding-size-guide,2026-12-17
