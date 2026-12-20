@@ -1,6 +1,6 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Resting,"Beds, blankets, crate pads, perches, hammocks",Sleeping and resting,Measure the pet first
-Feeding,"Bowls, feeding mats, water bowls, sealed food containers",Meals and water,Match to animal and home
-Carry & safety,"Carriers, mats, gates, harnesses, travel beds",Transport and safety,Check fit and listing details
-Play & care,"Toys, grooming brushes, scratching posts, litter accessories",Play and upkeep,Group by animal routine
-Animal groups,"Supplies for dogs, cats, birds, fish, small pets",Different household animals,Choose by species and size
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Resting,"Beds, blankets, crate pads, perches, hammocks",Sleeping and resting,Measure the pet first,pet-supplies-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/pet-supplies-category-facts,2026-12-17
+Feeding,"Bowls, feeding mats, water bowls, sealed food containers",Meals and water,Match to animal and home,pet-supplies-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/pet-supplies-category-facts,2026-12-17
+Carry & safety,"Carriers, mats, gates, harnesses, travel beds",Transport and safety,Check fit and listing details,pet-supplies-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/pet-supplies-category-facts,2026-12-17
+Play & care,"Toys, grooming brushes, scratching posts, litter accessories",Play and upkeep,Group by animal routine,pet-supplies-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/pet-supplies-category-facts,2026-12-17
+Animal groups,"Supplies for dogs, cats, birds, fish, small pets",Different household animals,Choose by species and size,pet-supplies-category-facts-r05,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/pet-supplies-category-facts,2026-12-17
