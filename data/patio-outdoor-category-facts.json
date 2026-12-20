@@ -74,7 +74,20 @@
       "outdoor-backyard-balcony",
       "room-living-room"
     ],
-    "note": "Reference grouping by outdoor use; outdoor suitability, care, and dimensions are stated on the listings."
+    "note": "Reference grouping by outdoor use; outdoor suitability, care, and dimensions are stated on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/patio-outdoor-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "patio-outdoor-category-facts-r01",
+      "patio-outdoor-category-facts-r02",
+      "patio-outdoor-category-facts-r03",
+      "patio-outdoor-category-facts-r04",
+      "patio-outdoor-category-facts-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/patio-outdoor-category-facts.csv",
