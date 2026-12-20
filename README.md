@@ -21,6 +21,20 @@ Public reference datasets for Gableby home essentials and décor: category facts
 
 Each entry has a CSV table and a JSON record with field docs. Values are public nominal reference figures for planning and comparison; exact product dimensions, materials, and stock are stated on the Gableby product listings. This repository does not list individual product measurements, material compositions, performance claims, ratings, or sales figures.
 
+### Provenance columns
+
+Every CSV row carries the original content columns plus these provenance fields:
+
+| Field | Meaning |
+|---|---|
+| `row_id` | Stable row identifier, `{handle}-r{NN}`, matching the JSON `rowIds` list |
+| `source_type` | Source level: `code`, `published_standard`, or `gableby_standard`; this release marks all 30 entries `gableby_standard` |
+| `source_ref` | Plain-language basis for the level (catalog/room mapping, or compiled common U.S. nominal sizing) |
+| `source_url` | Entry page where the mapping or reference can be reviewed |
+| `last_verified` | Verification date, ISO `YYYY-MM-DD` |
+
+A row is tagged `published_standard` or `code` only when a published source or regulation can be cited; otherwise it remains `gableby_standard`. The JSON record mirrors this in an `entry.source` object and a `rowIds` array ordered to match the `rows` array.
+
 ## Entries
 
 | Entry | Group | Rows | Unit | CSV | JSON |
