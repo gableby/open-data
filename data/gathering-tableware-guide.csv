@@ -1,5 +1,5 @@
-Guests,Place settings,Serveware,General reference
-2,2 settings,1 shared platter or bowl,Intimate meal
-4,4 settings,Platter plus serving bowls,Everyday gathering
-6,6 settings,Serving pieces for main and sides,Family dinner
-8,8 settings,Larger serveware and extra glasses,Larger gathering
+Guests,Place settings,Serveware,General reference,row_id,source_type,source_ref,source_url,last_verified
+2,2 settings,1 shared platter or bowl,Intimate meal,gathering-tableware-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/gathering-tableware-guide,2026-12-17
+4,4 settings,Platter plus serving bowls,Everyday gathering,gathering-tableware-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/gathering-tableware-guide,2026-12-17
+6,6 settings,Serving pieces for main and sides,Family dinner,gathering-tableware-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/gathering-tableware-guide,2026-12-17
+8,8 settings,Larger serveware and extra glasses,Larger gathering,gathering-tableware-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/gathering-tableware-guide,2026-12-17
