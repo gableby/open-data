@@ -58,7 +58,18 @@
       "ref-gathering-tableware",
       "category-kitchen-dining"
     ],
-    "note": "Reference grouping by event role; pack counts, materials, and reusability are stated on the listings."
+    "note": "Reference grouping by event role; pack counts, materials, and reusability are stated on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/party-supplies-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "party-supplies-category-facts-r01",
+      "party-supplies-category-facts-r02",
+      "party-supplies-category-facts-r03"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/party-supplies-category-facts.csv",
