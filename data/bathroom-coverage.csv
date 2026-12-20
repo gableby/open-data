@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Bath textiles,"Towels, bath rugs, shower curtains, linens",Wash space,Match fixture and layout
-Accessories,"Holders, dispensers, hooks, accessory sets",Vanity and wall pieces,Group by the same wall
-Storage & mirrors,"Over-the-toilet storage, shelves, mirrors",Wash-space storage,Measure the wall space
-Fixtures & fittings,Shower and bath fixture and accessory pieces,The wash space,Check compatibility
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Bath textiles,"Towels, bath rugs, shower curtains, linens",Wash space,Match fixture and layout,bathroom-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bathroom-coverage,2026-12-17
+Accessories,"Holders, dispensers, hooks, accessory sets",Vanity and wall pieces,Group by the same wall,bathroom-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bathroom-coverage,2026-12-17
+Storage & mirrors,"Over-the-toilet storage, shelves, mirrors",Wash-space storage,Measure the wall space,bathroom-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bathroom-coverage,2026-12-17
+Fixtures & fittings,Shower and bath fixture and accessory pieces,The wash space,Check compatibility,bathroom-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/bathroom-coverage,2026-12-17
