@@ -74,7 +74,20 @@
       "ref-pet-bed-size",
       "room-living-room"
     ],
-    "note": "Reference grouping by pet routine; dimensions, fit, and care are stated on each product listing."
+    "note": "Reference grouping by pet routine; dimensions, fit, and care are stated on each product listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/pet-supplies-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "pet-supplies-category-facts-r01",
+      "pet-supplies-category-facts-r02",
+      "pet-supplies-category-facts-r03",
+      "pet-supplies-category-facts-r04",
+      "pet-supplies-category-facts-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-supplies-category-facts.csv",
