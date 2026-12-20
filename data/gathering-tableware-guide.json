@@ -60,7 +60,19 @@
       "room-dining-room",
       "ref-dining-table-seats"
     ],
-    "note": "Reference setup by guest count; pack counts, materials, and table fit are confirmed on the product listings."
+    "note": "Reference setup by guest count; pack counts, materials, and table fit are confirmed on the product listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/gathering-tableware-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "gathering-tableware-guide-r01",
+      "gathering-tableware-guide-r02",
+      "gathering-tableware-guide-r03",
+      "gathering-tableware-guide-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/gathering-tableware-guide.csv",
