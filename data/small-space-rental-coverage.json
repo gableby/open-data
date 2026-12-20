@@ -64,7 +64,19 @@
       "category-organization",
       "room-living-room"
     ],
-    "note": "Reference compact and rental-friendly options; dimensions and install type are on the listings."
+    "note": "Reference compact and rental-friendly options; dimensions and install type are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/small-space-rental-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "small-space-rental-coverage-r01",
+      "small-space-rental-coverage-r02",
+      "small-space-rental-coverage-r03",
+      "small-space-rental-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/small-space-rental-coverage.csv",
