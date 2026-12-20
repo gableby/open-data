@@ -74,7 +74,20 @@
       "ref-storage-by-room",
       "room-hallway-mudroom"
     ],
-    "note": "Reference grouping by stored item; dimensions and capacity are listed on each product page."
+    "note": "Reference grouping by stored item; dimensions and capacity are listed on each product page.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/organization-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "organization-category-facts-r01",
+      "organization-category-facts-r02",
+      "organization-category-facts-r03",
+      "organization-category-facts-r04",
+      "organization-category-facts-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/organization-category-facts.csv",
