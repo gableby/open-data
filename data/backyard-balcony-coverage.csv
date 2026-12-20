@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Seating,"Patio chairs, sofas, loveseats, loungers, benches",Outdoor relaxing,Measure the footprint
-Dining,"Outdoor tables, chair sets, bistro and bar sets",Meals outside,Scale to open-air space
-Shade & ground,"Umbrellas, outdoor rugs, cushions",Cover and soft finish,Match to seating
-Plants & storage,"Planters, lanterns, deck boxes, storage benches",Plants and outdoor items,Check off-season storage
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Seating,"Patio chairs, sofas, loveseats, loungers, benches",Outdoor relaxing,Measure the footprint,backyard-balcony-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/backyard-balcony-coverage,2026-12-17
+Dining,"Outdoor tables, chair sets, bistro and bar sets",Meals outside,Scale to open-air space,backyard-balcony-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/backyard-balcony-coverage,2026-12-17
+Shade & ground,"Umbrellas, outdoor rugs, cushions",Cover and soft finish,Match to seating,backyard-balcony-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/backyard-balcony-coverage,2026-12-17
+Plants & storage,"Planters, lanterns, deck boxes, storage benches",Plants and outdoor items,Check off-season storage,backyard-balcony-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/backyard-balcony-coverage,2026-12-17
