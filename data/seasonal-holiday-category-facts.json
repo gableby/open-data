@@ -64,7 +64,19 @@
       "category-home-decor",
       "outdoor-backyard-balcony"
     ],
-    "note": "Reference grouping by occasion; dimensions, materials, and off-season care are stated on the listings."
+    "note": "Reference grouping by occasion; dimensions, materials, and off-season care are stated on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/seasonal-holiday-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "seasonal-holiday-category-facts-r01",
+      "seasonal-holiday-category-facts-r02",
+      "seasonal-holiday-category-facts-r03",
+      "seasonal-holiday-category-facts-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/seasonal-holiday-category-facts.csv",
