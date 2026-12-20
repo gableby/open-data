@@ -1,6 +1,6 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Outdoor seating,"Chairs, sofas, loveseats, benches, loungers, swings",Open-air relaxing,Measure deck or balcony first
-Outdoor dining,"Tables, chair sets, bistro and bar sets",Meals outside,Scale to the footprint
-Shade & comfort,"Umbrellas, cushions, pillows, outdoor rugs",Cover and soft finish,Match to seating group
-Planters & décor,"Planters, lanterns, outdoor accents",Plants and styling,Choose by outdoor placement
-Outdoor storage,"Deck boxes, storage benches, off-season storage",Protecting outdoor items,Check cover and care
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Outdoor seating,"Chairs, sofas, loveseats, benches, loungers, swings",Open-air relaxing,Measure deck or balcony first,patio-outdoor-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/patio-outdoor-category-facts,2026-12-17
+Outdoor dining,"Tables, chair sets, bistro and bar sets",Meals outside,Scale to the footprint,patio-outdoor-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/patio-outdoor-category-facts,2026-12-17
+Shade & comfort,"Umbrellas, cushions, pillows, outdoor rugs",Cover and soft finish,Match to seating group,patio-outdoor-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/patio-outdoor-category-facts,2026-12-17
+Planters & décor,"Planters, lanterns, outdoor accents",Plants and styling,Choose by outdoor placement,patio-outdoor-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/patio-outdoor-category-facts,2026-12-17
+Outdoor storage,"Deck boxes, storage benches, off-season storage",Protecting outdoor items,Check cover and care,patio-outdoor-category-facts-r05,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/patio-outdoor-category-facts,2026-12-17
