@@ -1,6 +1,6 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Rugs & mirrors,"Area and runner rugs, accent and wall mirrors",Grounding and reflecting,Scale to the furniture
-Wall décor,"Art, frames, shelves, panels, clocks, tapestries",Wall styling,Match to wall size
-Textiles,"Throw pillows, throws, table runners, textiles",Soft layers,Layer with the furniture
-Accent pieces,"Vases, candle holders, trays, baskets, poufs",Finishing objects,Group by one palette
-Fragrance & ambient,Candles and decorative accent styling,Ambient décor,Choose by the room
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Rugs & mirrors,"Area and runner rugs, accent and wall mirrors",Grounding and reflecting,Scale to the furniture,home-decor-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-decor-category-facts,2026-12-17
+Wall décor,"Art, frames, shelves, panels, clocks, tapestries",Wall styling,Match to wall size,home-decor-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-decor-category-facts,2026-12-17
+Textiles,"Throw pillows, throws, table runners, textiles",Soft layers,Layer with the furniture,home-decor-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-decor-category-facts,2026-12-17
+Accent pieces,"Vases, candle holders, trays, baskets, poufs",Finishing objects,Group by one palette,home-decor-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-decor-category-facts,2026-12-17
+Fragrance & ambient,Candles and decorative accent styling,Ambient décor,Choose by the room,home-decor-category-facts-r05,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-decor-category-facts,2026-12-17
