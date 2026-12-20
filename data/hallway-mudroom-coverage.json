@@ -64,7 +64,19 @@
       "category-organization",
       "room-laundry-utility"
     ],
-    "note": "Reference entryway layout; organizer dimensions and install type are on the listings."
+    "note": "Reference entryway layout; organizer dimensions and install type are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/hallway-mudroom-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "hallway-mudroom-coverage-r01",
+      "hallway-mudroom-coverage-r02",
+      "hallway-mudroom-coverage-r03",
+      "hallway-mudroom-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/hallway-mudroom-coverage.csv",
