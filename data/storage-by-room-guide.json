@@ -66,7 +66,20 @@
       "category-organization",
       "room-hallway-mudroom"
     ],
-    "note": "Room-based reference; organizer dimensions and capacity are listed on each product page."
+    "note": "Room-based reference; organizer dimensions and capacity are listed on each product page.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/storage-by-room-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "storage-by-room-guide-r01",
+      "storage-by-room-guide-r02",
+      "storage-by-room-guide-r03",
+      "storage-by-room-guide-r04",
+      "storage-by-room-guide-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/storage-by-room-guide.csv",
