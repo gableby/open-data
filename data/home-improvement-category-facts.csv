@@ -1,4 +1,4 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Hardware & basics,Household hardware and repair essentials,Upkeep and small fixes,Match to the project
-Fixtures & fittings,Kitchen and bath fixture and accessory pieces,Wash and cook spaces,Check compatibility
-Maintenance storage,Organization and storage for tools and supplies,Holding upkeep items,Fit to utility space
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Hardware & basics,Household hardware and repair essentials,Upkeep and small fixes,Match to the project,home-improvement-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-improvement-category-facts,2026-12-17
+Fixtures & fittings,Kitchen and bath fixture and accessory pieces,Wash and cook spaces,Check compatibility,home-improvement-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-improvement-category-facts,2026-12-17
+Maintenance storage,Organization and storage for tools and supplies,Holding upkeep items,Fit to utility space,home-improvement-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/home-improvement-category-facts,2026-12-17
