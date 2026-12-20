@@ -5,13 +5,17 @@ Public reference datasets for Gableby home essentials and décor: category facts
 - Website: https://gableby.com
 - Guides: https://guides.gableby.com/
 - Version: 1.0.0
+- Datasets: 30 tables, 125 rows
 - License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Scope: United States (50 states)
 - Verified: 2026-12-17
-- Repository: https://github.com/gableby/open-data
+- Catalogue: https://github.com/gableby/open-data
 - HF dataset: https://huggingface.co/datasets/gableby/open-data
-- Zenodo archive: https://zenodo.org/records/25379475 (DOI 10.5281/zenodo.25379475)
-- Figshare archive: https://figshare.com/articles/dataset/Gableby_Open_Data_Home_Essentials_and_D_cor_Category_Facts_Room_Coverage_and_Sizing_Reference_Standards_U_S_Market_v1_0_0/35397595 (DOI 10.6084/m9.figshare.35397595)
+- Concept DOI (latest version, persistent): [10.5281/zenodo.25379474](https://zenodo.org/doi/10.5281/zenodo.25379474)
+- Version DOI (this release, fixed): [10.5281/zenodo.25379475](https://zenodo.org/records/25379475)
+- Mirror DOI: [10.6084/m9.figshare.35397595.v1](https://figshare.com/articles/dataset/35397595)
+
+> Open Data release v1.0.0 — 30 datasets, 125 rows, CC BY 4.0, verified 2026-12-17. Concept DOI: 10.5281/zenodo.25379474; version DOI: 10.5281/zenodo.25379475.
 
 ## What each file contains
 
@@ -54,13 +58,38 @@ Each entry has a CSV table and a JSON record with field docs. Values are public 
 
 ## Citation
 
-If you quote a row, credit Gableby and link back to the entry page so the next reader can check the source. BibTeX style:
+If you quote a row, credit Gableby and link back to the entry page so the next reader can check the source. The concept DOI points to the latest version; the version DOI pins this exact release.
+
+### One-line reference
+
+> Gableby. "Gableby Open Data: Home Essentials and Décor Category Facts, Room Coverage, and Sizing Reference Standards (U.S. Market)," v1.0.0 (2026-12-17). Concept DOI: 10.5281/zenodo.25379474; version DOI: 10.5281/zenodo.25379475. https://gableby.com/pages/open-data
+
+### Per-table reference
+
+Each entry page carries its own one-line reference with the table title, row count, version, and DOI. Use the entry page URL listed in the table above when citing a single table.
+
+### BibTeX
 
 ```bibtex
 @misc{gableby-open-data,
   author = {Gableby},
+  title  = {Gableby Open Data: Home Essentials and D\'{e}cor Category Facts, Room Coverage, and Sizing Reference Standards (U.S. Market)},
   year   = {2026},
-  note   = {Version 1.0.0, CC BY 4.0},
+  version= {1.0.0},
+  note   = {CC BY 4.0; 30 datasets, 125 rows, verified 2026-12-17},
+  doi    = {10.5281/zenodo.25379475},
   url    = {https://gableby.com/pages/open-data}
 }
 ```
+
+### APA
+
+> Gableby. (2026). *Gableby Open Data: Home Essentials and décor category facts, room coverage, and sizing reference standards (U.S. Market)* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25379475
+
+### MLA
+
+> Gableby. *Gableby Open Data: Home Essentials and Décor Category Facts, Room Coverage, and Sizing Reference Standards (U.S. Market)*. v1.0.0, 2026, https://doi.org/10.5281/zenodo.25379475.
+
+### Attribution note
+
+These reference values are public nominal figures for planning and comparison. Exact product dimensions, materials, and stock are stated on the Gableby product listings. Third-party datasets that share similar category or sizing topics are not Gableby Open Data unless they carry one of the DOIs listed above.
