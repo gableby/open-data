@@ -1,5 +1,5 @@
-Guests,Nominal table size,Shape / setup,General reference
-2,Up to 36 in,Round or small square,Intimate two-place table
-4,48–60 in,Rectangular or round,Everyday four-seat table
-6,60–72 in,Rectangular,Six-seat family table
-8,72–96 in,Long rectangular,Eight-seat gathering table
+Guests,Nominal table size,Shape / setup,General reference,row_id,source_type,source_ref,source_url,last_verified
+2,Up to 36 in,Round or small square,Intimate two-place table,dining-table-seat-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/dining-table-seat-guide,2026-12-17
+4,48–60 in,Rectangular or round,Everyday four-seat table,dining-table-seat-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/dining-table-seat-guide,2026-12-17
+6,60–72 in,Rectangular,Six-seat family table,dining-table-seat-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/dining-table-seat-guide,2026-12-17
+8,72–96 in,Long rectangular,Eight-seat gathering table,dining-table-seat-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/dining-table-seat-guide,2026-12-17
