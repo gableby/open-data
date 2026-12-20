@@ -1,5 +1,5 @@
-Bed size,Nominal length (in),Pet profile,General reference
-Small,Up to 24,Toy and small pets,Small curled resting bed
-Medium,24–34,Medium pets,Everyday resting bed
-Large,34–44,Large pets,Roomier stretching bed
-X-Large,44 and up,Extra-large pets,Wide resting bed
+Bed size,Nominal length (in),Pet profile,General reference,row_id,source_type,source_ref,source_url,last_verified
+Small,Up to 24,Toy and small pets,Small curled resting bed,pet-bed-size-guide-r01,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pet-bed-size-guide,2026-12-17
+Medium,24–34,Medium pets,Everyday resting bed,pet-bed-size-guide-r02,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pet-bed-size-guide,2026-12-17
+Large,34–44,Large pets,Roomier stretching bed,pet-bed-size-guide-r03,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pet-bed-size-guide,2026-12-17
+X-Large,44 and up,Extra-large pets,Wide resting bed,pet-bed-size-guide-r04,gableby_standard,Common U.S. nominal sizing compiled for Gableby planning reference.,https://gableby.com/pages/pet-bed-size-guide,2026-12-17
