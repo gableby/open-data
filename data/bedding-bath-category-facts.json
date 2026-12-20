@@ -68,7 +68,19 @@
       "room-bedroom",
       "ref-bedding-pillow-sizing"
     ],
-    "note": "Reference pairing by mattress and room; exact dimensions, depth, and care are stated on each product listing."
+    "note": "Reference pairing by mattress and room; exact dimensions, depth, and care are stated on each product listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/bedding-bath-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "bedding-bath-category-facts-r01",
+      "bedding-bath-category-facts-r02",
+      "bedding-bath-category-facts-r03",
+      "bedding-bath-category-facts-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedding-bath-category-facts.csv",
