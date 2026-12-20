@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Bed linens,"Sheets, duvets, and sets matched to mattress size",Dressing the bed,Match to mattress size and depth
-Bedding layers,"Blankets, quilts, throws, pads, toppers",Warmth and layering,Pair with the mattress and season
-Pillows,"Sleeping pillows, shams, inserts",Head of the bed,Match the sleeping pillow to bed size
-Bath textiles,"Towels, rugs, shower curtains, linens",Wash space,Choose by fixture and layout
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Bed linens,"Sheets, duvets, and sets matched to mattress size",Dressing the bed,Match to mattress size and depth,bedding-bath-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/bedding-bath-category-facts,2026-12-17
+Bedding layers,"Blankets, quilts, throws, pads, toppers",Warmth and layering,Pair with the mattress and season,bedding-bath-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/bedding-bath-category-facts,2026-12-17
+Pillows,"Sleeping pillows, shams, inserts",Head of the bed,Match the sleeping pillow to bed size,bedding-bath-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/bedding-bath-category-facts,2026-12-17
+Bath textiles,"Towels, rugs, shower curtains, linens",Wash space,Choose by fixture and layout,bedding-bath-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/bedding-bath-category-facts,2026-12-17
