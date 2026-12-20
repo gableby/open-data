@@ -1,6 +1,6 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Closet & wardrobe,"Organizers, shelves, hanging pieces, shoe racks, dividers",Clothing and footwear,Measure closet opening first
-Pantry & food,"Bins, canisters, spice racks, sealed storage",Food and staples,Fit to shelf and cabinet
-Drawer & cabinet,"Organizers, dividers, trays, small-part storage",Small items and utensils,Match to drawer dimensions
-Under-bed & entryway,"Bins, hooks, benches, drop-zone pieces",Off-season and daily items,Free-standing suits rentals
-Household,"Baskets, crates, boxes, hampers, utility organizers",General storage,Group by what it holds
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Closet & wardrobe,"Organizers, shelves, hanging pieces, shoe racks, dividers",Clothing and footwear,Measure closet opening first,organization-category-facts-r01,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/organization-category-facts,2026-12-17
+Pantry & food,"Bins, canisters, spice racks, sealed storage",Food and staples,Fit to shelf and cabinet,organization-category-facts-r02,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/organization-category-facts,2026-12-17
+Drawer & cabinet,"Organizers, dividers, trays, small-part storage",Small items and utensils,Match to drawer dimensions,organization-category-facts-r03,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/organization-category-facts,2026-12-17
+Under-bed & entryway,"Bins, hooks, benches, drop-zone pieces",Off-season and daily items,Free-standing suits rentals,organization-category-facts-r04,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/organization-category-facts,2026-12-17
+Household,"Baskets, crates, boxes, hampers, utility organizers",General storage,Group by what it holds,organization-category-facts-r05,gableby_standard,Gableby catalog category mapping.,https://gableby.com/pages/organization-category-facts,2026-12-17
