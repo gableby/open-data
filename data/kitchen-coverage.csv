@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Cookware & bakeware,"Skillets, saucepans, stockpots, baking sheets",Cooking and baking,Group by cooking flow
-Food storage,"Canisters, sealed containers, pantry organizers",Food and staples,Fit to pantry space
-Tableware & serveware,"Plates, bowls, mugs, glasses, serving pieces",Meals and sharing,Plan settings per guest
-Organization,"Racks, dividers, small-space storage",Keeping the kitchen workable,Measure cabinet space
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Cookware & bakeware,"Skillets, saucepans, stockpots, baking sheets",Cooking and baking,Group by cooking flow,kitchen-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/kitchen-coverage,2026-12-17
+Food storage,"Canisters, sealed containers, pantry organizers",Food and staples,Fit to pantry space,kitchen-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/kitchen-coverage,2026-12-17
+Tableware & serveware,"Plates, bowls, mugs, glasses, serving pieces",Meals and sharing,Plan settings per guest,kitchen-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/kitchen-coverage,2026-12-17
+Organization,"Racks, dividers, small-space storage",Keeping the kitchen workable,Measure cabinet space,kitchen-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/kitchen-coverage,2026-12-17
