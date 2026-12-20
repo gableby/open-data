@@ -64,7 +64,19 @@
       "category-patio-outdoor",
       "room-living-room"
     ],
-    "note": "Reference outdoor layout; weather suitability, care, and dimensions are on the listings."
+    "note": "Reference outdoor layout; weather suitability, care, and dimensions are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/backyard-balcony-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "backyard-balcony-coverage-r01",
+      "backyard-balcony-coverage-r02",
+      "backyard-balcony-coverage-r03",
+      "backyard-balcony-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/backyard-balcony-coverage.csv",
