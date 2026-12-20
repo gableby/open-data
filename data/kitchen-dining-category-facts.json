@@ -74,7 +74,20 @@
       "room-kitchen",
       "ref-gathering-tableware"
     ],
-    "note": "Reference grouping by cooking and table use; dimensions, pack counts, and care are stated on the product listings."
+    "note": "Reference grouping by cooking and table use; dimensions, pack counts, and care are stated on the product listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby catalog category mapping.",
+      "url": "https://gableby.com/pages/kitchen-dining-category-facts",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "kitchen-dining-category-facts-r01",
+      "kitchen-dining-category-facts-r02",
+      "kitchen-dining-category-facts-r03",
+      "kitchen-dining-category-facts-r04",
+      "kitchen-dining-category-facts-r05"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-dining-category-facts.csv",
