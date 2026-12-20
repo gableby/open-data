@@ -26,11 +26,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/furniture-category-facts",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/furniture-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/furniture-category-facts.json",
-      "description": "What the Gableby furniture category covers — seating, beds, tables, storage, and accent pieces for U.S. homes."
+      "description": "What the Gableby furniture category covers — seating, beds, tables, storage, and accent pieces for U.S. homes.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "bedding-bath-category-facts",
@@ -38,11 +39,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/bedding-bath-category-facts",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedding-bath-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedding-bath-category-facts.json",
-      "description": "What the bedding and bath category covers — bed linens, layers, pillows, bathroom textiles, and accessories for U.S. homes."
+      "description": "What the bedding and bath category covers — bed linens, layers, pillows, bathroom textiles, and accessories for U.S. homes.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "kitchen-dining-category-facts",
@@ -50,11 +52,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/kitchen-dining-category-facts",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-dining-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-dining-category-facts.json",
-      "description": "What the kitchen and dining category covers — cookware, serveware, tableware, drinkware, and food storage for everyday U.S. homes."
+      "description": "What the kitchen and dining category covers — cookware, serveware, tableware, drinkware, and food storage for everyday U.S. homes.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "lighting-category-facts",
@@ -62,11 +65,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/lighting-category-facts",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/lighting-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/lighting-category-facts.json",
-      "description": "What the lighting category covers — ambient, task, and accent fixtures, lamps, shades, and bulbs matched to each room."
+      "description": "What the lighting category covers — ambient, task, and accent fixtures, lamps, shades, and bulbs matched to each room.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "organization-category-facts",
@@ -74,11 +78,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/organization-category-facts",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/organization-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/organization-category-facts.json",
-      "description": "What the organization category covers — closet, pantry, drawer, under-bed, entryway, and household storage that fits the space."
+      "description": "What the organization category covers — closet, pantry, drawer, under-bed, entryway, and household storage that fits the space.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "patio-outdoor-category-facts",
@@ -86,11 +91,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/patio-outdoor-category-facts",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/patio-outdoor-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/patio-outdoor-category-facts.json",
-      "description": "What the patio and outdoor category covers — seating, dining, shade, rugs, cushions, planters, and storage for decks and backyards."
+      "description": "What the patio and outdoor category covers — seating, dining, shade, rugs, cushions, planters, and storage for decks and backyards.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "pet-supplies-category-facts",
@@ -98,11 +104,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/pet-supplies-category-facts",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-supplies-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-supplies-category-facts.json",
-      "description": "What the pet supplies category covers — beds, bowls, carriers, toys, grooming, and everyday essentials for dogs, cats, and small pets."
+      "description": "What the pet supplies category covers — beds, bowls, carriers, toys, grooming, and everyday essentials for dogs, cats, and small pets.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "home-decor-category-facts",
@@ -110,11 +117,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/home-decor-category-facts",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-decor-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-decor-category-facts.json",
-      "description": "What the home décor category covers — rugs, mirrors, wall art, textiles, candles, vases, and decorative accents that tie a room together."
+      "description": "What the home décor category covers — rugs, mirrors, wall art, textiles, candles, vases, and decorative accents that tie a room together.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "party-supplies-category-facts",
@@ -122,11 +130,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/party-supplies-category-facts",
       "rows": 3,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/party-supplies-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/party-supplies-category-facts.json",
-      "description": "What the party supplies category covers — tableware, décor, balloons, and favors for gatherings and celebrations in U.S. homes."
+      "description": "What the party supplies category covers — tableware, décor, balloons, and favors for gatherings and celebrations in U.S. homes.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "home-improvement-category-facts",
@@ -134,11 +143,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/home-improvement-category-facts",
       "rows": 3,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-improvement-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-improvement-category-facts.json",
-      "description": "What the home improvement category covers — tools, storage, and maintenance basics for upkeep and around-the-house projects."
+      "description": "What the home improvement category covers — tools, storage, and maintenance basics for upkeep and around-the-house projects.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "seasonal-holiday-category-facts",
@@ -146,11 +156,12 @@
       "group": "category",
       "url": "https://gableby.com/pages/seasonal-holiday-category-facts",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/seasonal-holiday-category-facts.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/seasonal-holiday-category-facts.json",
-      "description": "What the seasonal and holiday category covers — décor and gifts for Christmas, Easter, Fourth of July, Father's Day, and other seasonal occasions."
+      "description": "What the seasonal and holiday category covers — décor and gifts for Christmas, Easter, Fourth of July, Father's Day, and other seasonal occasions.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "living-room-coverage",
@@ -158,11 +169,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/living-room-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/living-room-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/living-room-coverage.json",
-      "description": "What the living room covers — seating, surfaces, media, rugs, lighting, and décor for the main gathering space."
+      "description": "What the living room covers — seating, surfaces, media, rugs, lighting, and décor for the main gathering space.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "bedroom-coverage",
@@ -170,11 +182,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/bedroom-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedroom-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedroom-coverage.json",
-      "description": "What the bedroom covers — beds, bedding, storage, lighting, and textiles for rest and dressing."
+      "description": "What the bedroom covers — beds, bedding, storage, lighting, and textiles for rest and dressing.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "dining-room-coverage",
@@ -182,11 +195,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/dining-room-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-room-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-room-coverage.json",
-      "description": "What the dining room covers — tables, seating, serveware, place settings, and lighting for meals and gatherings."
+      "description": "What the dining room covers — tables, seating, serveware, place settings, and lighting for meals and gatherings.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "home-office-coverage",
@@ -194,11 +208,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/home-office-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-office-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/home-office-coverage.json",
-      "description": "What the home office covers — desks, seating, task lighting, storage, and organization for focused work."
+      "description": "What the home office covers — desks, seating, task lighting, storage, and organization for focused work.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "kitchen-coverage",
@@ -206,11 +221,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/kitchen-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-coverage.json",
-      "description": "What the kitchen covers — cookware, food storage, tableware, and organization for everyday cooking and meals."
+      "description": "What the kitchen covers — cookware, food storage, tableware, and organization for everyday cooking and meals.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "bathroom-coverage",
@@ -218,11 +234,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/bathroom-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bathroom-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/bathroom-coverage.json",
-      "description": "What the bathroom covers — bath textiles, accessories, storage, mirrors, and fixtures for the wash space."
+      "description": "What the bathroom covers — bath textiles, accessories, storage, mirrors, and fixtures for the wash space.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "hallway-mudroom-coverage",
@@ -230,11 +247,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/hallway-mudroom-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/hallway-mudroom-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/hallway-mudroom-coverage.json",
-      "description": "What the hallway and mudroom cover — seating, hooks, storage, organization, and lighting for entry and transition spaces."
+      "description": "What the hallway and mudroom cover — seating, hooks, storage, organization, and lighting for entry and transition spaces.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "laundry-utility-coverage",
@@ -242,11 +260,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/laundry-utility-coverage",
       "rows": 3,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/laundry-utility-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/laundry-utility-coverage.json",
-      "description": "What the laundry and utility room covers — hampers, storage, cleaning organization, and drying pieces for behind-the-scenes spaces."
+      "description": "What the laundry and utility room covers — hampers, storage, cleaning organization, and drying pieces for behind-the-scenes spaces.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "small-space-rental-coverage",
@@ -254,11 +273,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/small-space-rental-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/small-space-rental-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/small-space-rental-coverage.json",
-      "description": "Compact, multi-use, and easy-to-move pieces for small apartments and rentals, with no-drill and flexible options."
+      "description": "Compact, multi-use, and easy-to-move pieces for small apartments and rentals, with no-drill and flexible options.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "backyard-balcony-coverage",
@@ -266,11 +286,12 @@
       "group": "room",
       "url": "https://gableby.com/pages/backyard-balcony-coverage",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/backyard-balcony-coverage.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/backyard-balcony-coverage.json",
-      "description": "What backyard, deck, and balcony spaces cover — outdoor seating, dining, shade, rugs, planters, and storage."
+      "description": "What backyard, deck, and balcony spaces cover — outdoor seating, dining, shade, rugs, planters, and storage.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "mattress-size-guide",
@@ -278,11 +299,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/mattress-size-guide",
       "rows": 6,
-      "columns": 4,
+      "columns": 9,
       "unit": "inches",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/mattress-size-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/mattress-size-guide.json",
-      "description": "Nominal mattress sizes used across U.S. bedding and beds, with width and length in inches for comparing frames and sheets."
+      "description": "Nominal mattress sizes used across U.S. bedding and beds, with width and length in inches for comparing frames and sheets.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "sofa-seat-count-guide",
@@ -290,11 +312,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/sofa-seat-count-guide",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "inches",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/sofa-seat-count-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/sofa-seat-count-guide.json",
-      "description": "Common nominal widths by sofa seat count, from armchair to four-seat sofa, for comparing a seating group to the room."
+      "description": "Common nominal widths by sofa seat count, from armchair to four-seat sofa, for comparing a seating group to the room.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "dining-table-seat-guide",
@@ -302,11 +325,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/dining-table-seat-guide",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "inches",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-table-seat-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/dining-table-seat-guide.json",
-      "description": "Nominal table sizes and seating by guest count, with approximate edge room per person, for planning a dining set."
+      "description": "Nominal table sizes and seating by guest count, with approximate edge room per person, for planning a dining set.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "rug-size-layout-guide",
@@ -314,11 +338,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/rug-size-layout-guide",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "feet",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/rug-size-layout-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/rug-size-layout-guide.json",
-      "description": "Common nominal rug sizes by room and use, from runners to large living-room rugs, for laying rugs under furniture."
+      "description": "Common nominal rug sizes by room and use, from runners to large living-room rugs, for laying rugs under furniture.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "pillow-bedding-size-guide",
@@ -326,11 +351,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/pillow-bedding-size-guide",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "inches",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pillow-bedding-size-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/pillow-bedding-size-guide.json",
-      "description": "Nominal pillow and sham sizes that pair with mattress sizes, in inches, for matching pillows, shams, and bed layers."
+      "description": "Nominal pillow and sham sizes that pair with mattress sizes, in inches, for matching pillows, shams, and bed layers.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "pet-bed-size-guide",
@@ -338,11 +364,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/pet-bed-size-guide",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "inches",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-bed-size-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-bed-size-guide.json",
-      "description": "General pet bed sizes by pet size, for choosing a resting bed that fits the animal when it stretches and curls."
+      "description": "General pet bed sizes by pet size, for choosing a resting bed that fits the animal when it stretches and curls.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "room-lighting-zones-guide",
@@ -350,11 +377,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/room-lighting-zones-guide",
       "rows": 3,
-      "columns": 4,
+      "columns": 9,
       "unit": "zone",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/room-lighting-zones-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/room-lighting-zones-guide.json",
-      "description": "The three lighting roles in a room — ambient, task, and accent — and the fixtures that cover each zone."
+      "description": "The three lighting roles in a room — ambient, task, and accent — and the fixtures that cover each zone.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "storage-by-room-guide",
@@ -362,11 +390,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/storage-by-room-guide",
       "rows": 5,
-      "columns": 4,
+      "columns": 9,
       "unit": "type",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/storage-by-room-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/storage-by-room-guide.json",
-      "description": "Where common household items are stored by room, matched to the organizer types that fit each space."
+      "description": "Where common household items are stored by room, matched to the organizer types that fit each space.",
+      "sourceType": "gableby_standard"
     },
     {
       "handle": "gathering-tableware-guide",
@@ -374,11 +403,12 @@
       "group": "reference",
       "url": "https://gableby.com/pages/gathering-tableware-guide",
       "rows": 4,
-      "columns": 4,
+      "columns": 9,
       "unit": "settings",
       "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/gathering-tableware-guide.csv",
       "json": "https://raw.githubusercontent.com/gableby/open-data/main/data/gathering-tableware-guide.json",
-      "description": "How place settings and serveware scale with guest count for home gatherings, for planning tables for everyday meals and parties."
+      "description": "How place settings and serveware scale with guest count for home gatherings, for planning tables for everyday meals and parties.",
+      "sourceType": "gableby_standard"
     }
   ]
 }
