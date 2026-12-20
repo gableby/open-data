@@ -6,7 +6,19 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "scope": "United States (50 states)",
   "verified": "2026-12-17",
+  "totalDatasets": 30,
+  "totalRows": 125,
   "catalogUrl": "https://github.com/gableby/open-data",
+  "doi": {
+    "concept": "10.5281/zenodo.25379474",
+    "version": "10.5281/zenodo.25379475",
+    "figshare": "10.6084/m9.figshare.35397595.v1"
+  },
+  "recordUrls": {
+    "zenodoConcept": "https://zenodo.org/doi/10.5281/zenodo.25379474",
+    "zenodoVersion": "https://zenodo.org/records/25379475",
+    "figshare": "https://figshare.com/articles/dataset/35397595"
+  },
   "entries": [
     {
       "handle": "furniture-category-facts",
