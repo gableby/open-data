@@ -60,7 +60,19 @@
       "category-pet-supplies",
       "room-living-room"
     ],
-    "note": "Nominal reference ranges; measure the pet and confirm the bed dimensions on the product listing."
+    "note": "Nominal reference ranges; measure the pet and confirm the bed dimensions on the product listing.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Common U.S. nominal sizing compiled for Gableby planning reference.",
+      "url": "https://gableby.com/pages/pet-bed-size-guide",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "pet-bed-size-guide-r01",
+      "pet-bed-size-guide-r02",
+      "pet-bed-size-guide-r03",
+      "pet-bed-size-guide-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/pet-bed-size-guide.csv",
