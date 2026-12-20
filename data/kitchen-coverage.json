@@ -64,7 +64,19 @@
       "category-kitchen-dining",
       "ref-storage-by-room"
     ],
-    "note": "Reference kitchen workflow; cookware dimensions, pack counts, and care are on the listings."
+    "note": "Reference kitchen workflow; cookware dimensions, pack counts, and care are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/kitchen-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "kitchen-coverage-r01",
+      "kitchen-coverage-r02",
+      "kitchen-coverage-r03",
+      "kitchen-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/kitchen-coverage.csv",
