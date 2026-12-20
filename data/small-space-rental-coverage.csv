@@ -1,5 +1,5 @@
-Piece type,Nominal spec / setup,Typical use,General reference
-Compact seating & tables,"Scaled-down sofas, chairs, tables",Tight rooms,Measure the doorway too
-Multi-use pieces,"Futons, daybeds, ottomans, dual-role items",Two roles in one,Prioritize flexible pieces
-"Moveable, no-drill","Free-standing, over-door, non-permanent pieces",Rental-friendly setup,No wall mounting needed
-Space-saving storage,"Under-bed, vertical, stackable organizers",Making room,Use vertical and under-bed space
+Piece type,Nominal spec / setup,Typical use,General reference,row_id,source_type,source_ref,source_url,last_verified
+Compact seating & tables,"Scaled-down sofas, chairs, tables",Tight rooms,Measure the doorway too,small-space-rental-coverage-r01,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/small-space-rental-coverage,2026-12-17
+Multi-use pieces,"Futons, daybeds, ottomans, dual-role items",Two roles in one,Prioritize flexible pieces,small-space-rental-coverage-r02,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/small-space-rental-coverage,2026-12-17
+"Moveable, no-drill","Free-standing, over-door, non-permanent pieces",Rental-friendly setup,No wall mounting needed,small-space-rental-coverage-r03,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/small-space-rental-coverage,2026-12-17
+Space-saving storage,"Under-bed, vertical, stackable organizers",Making room,Use vertical and under-bed space,small-space-rental-coverage-r04,gableby_standard,Gableby room and setup mapping.,https://gableby.com/pages/small-space-rental-coverage,2026-12-17
