@@ -64,7 +64,19 @@
       "category-bedding-bath",
       "ref-bed-mattress-sizes"
     ],
-    "note": "Reference room layout; mattress and furniture dimensions, depth, and care are on the listings."
+    "note": "Reference room layout; mattress and furniture dimensions, depth, and care are on the listings.",
+    "source": {
+      "type": "gableby_standard",
+      "ref": "Gableby room and setup mapping.",
+      "url": "https://gableby.com/pages/bedroom-coverage",
+      "lastVerified": "2026-12-17"
+    },
+    "rowIds": [
+      "bedroom-coverage-r01",
+      "bedroom-coverage-r02",
+      "bedroom-coverage-r03",
+      "bedroom-coverage-r04"
+    ]
   },
   "distribution": {
     "csv": "https://raw.githubusercontent.com/gableby/open-data/main/data/bedroom-coverage.csv",
